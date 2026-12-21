@@ -1,0 +1,8874 @@
+{
+  "sources": {
+    "international": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
+    "usa2": "http://iptv-epg.org/files/epg-us.xml",
+    "iptv_epg_custom1": "https://iptv-epg.org/files/epg-nsvgrxlqnl.xml",
+    "iptv_epg_custom2": "https://iptv-epg.org/files/epg-gegrisehsb.xml"
+  },
+  "channels": {
+    "amc.us": [
+      {
+        "source": "international",
+        "source_id": "AMC+.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "AMC.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "AMC.ca"
+      }
+    ],
+    "aande.us": [
+      {
+        "source": "international",
+        "source_id": "A.and.E.HD.East.us2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "AandE.ca"
+      }
+    ],
+    "accuweather.us": [
+      {
+        "source": "international",
+        "source_id": "AccuWeather.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Accuweather.us"
+      }
+    ],
+    "americanheroeschannel.us": [
+      {
+        "source": "international",
+        "source_id": "American.Heroes.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "AmericanHeroesChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "AmericanHeroesChannel.ca"
+      }
+    ],
+    "animalplanet.us": [
+      {
+        "source": "international",
+        "source_id": "Animal.Planet.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "AnimalPlanet.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "AnimalPlanet.au"
+      }
+    ],
+    "APLP": [
+      {
+        "source": "international",
+        "source_id": "Animal.Planet.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "AnimalPlanet.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "AnimalPlanet.au"
+      }
+    ],
+    "aspiretv.us": [
+      {
+        "source": "international",
+        "source_id": "ASPiRE.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ASPiRE.us"
+      }
+    ],
+    "axstv.us": [
+      {
+        "source": "international",
+        "source_id": "AXS.TV.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "AXSTV.us"
+      }
+    ],
+    "bet.us": [
+      {
+        "source": "international",
+        "source_id": "BET.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BET.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BET.za"
+      }
+    ],
+    "bether.us": [
+      {
+        "source": "international",
+        "source_id": "BET.Her.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BETHer.us"
+      }
+    ],
+    "betwest.us": [
+      {
+        "source": "international",
+        "source_id": "BET.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BET.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BET.za"
+      }
+    ],
+    "bravo.us": [
+      {
+        "source": "international",
+        "source_id": "Bravo.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Bravo.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Bravo.ca"
+      }
+    ],
+    "bravowest.us": [
+      {
+        "source": "international",
+        "source_id": "Bravo.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Bravo.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Bravo.ca"
+      }
+    ],
+    "buzzertv.us": [
+      {
+        "source": "international",
+        "source_id": "plex.tv.BUZZR.plex"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BUZZR.us"
+      }
+    ],
+    "comedycentral.us": [
+      {
+        "source": "international",
+        "source_id": "Comedy.Central.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ComedyCentral.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ComedyCentral.uk"
+      }
+    ],
+    "comet.us": [
+      {
+        "source": "international",
+        "source_id": "Comet.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Comet.us"
+      }
+    ],
+    "cookingchannel.us": [
+      {
+        "source": "international",
+        "source_id": "Cooking.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CookingChannel.us"
+      }
+    ],
+    "court.us": [
+      {
+        "source": "international",
+        "source_id": "Court.TV.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CourtTV.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CourtTV.uk"
+      }
+    ],
+    "cozinetwork.us": [
+      {
+        "source": "international",
+        "source_id": "COZI.TV.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CoziTV.us"
+      }
+    ],
+    "crimeinvestigation.us": [
+      {
+        "source": "international",
+        "source_id": "CRIME.+.INVESTIGATION.at"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CrimeandInvestigationNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CrimePlusInvestigation.ca"
+      }
+    ],
+    "destinationamerica.us": [
+      {
+        "source": "international",
+        "source_id": "Destination.America.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DestinationAmerica.us"
+      }
+    ],
+    "discoverychannel.us": [
+      {
+        "source": "international",
+        "source_id": "Discovery.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DiscoveryChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DiscoveryChannel.au"
+      }
+    ],
+    "discoveryfamily.us": [
+      {
+        "source": "international",
+        "source_id": "Discovery.Family.HD.ng"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DiscoveryFamilyChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DiscoveryFamily.za"
+      }
+    ],
+    "discoverylife.us": [
+      {
+        "source": "international",
+        "source_id": "Discovery.Life.HD.pl"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DiscoveryLifeChannel.us"
+      }
+    ],
+    "discoveryscience.us": [
+      {
+        "source": "international",
+        "source_id": "Discovery.Science.br"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ScienceChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DiscoveryScience.uk"
+      }
+    ],
+    "motortrend.us": [
+      {
+        "source": "international",
+        "source_id": "MOTORTREND.HD.us2"
+      }
+    ],
+    "discoverychannelwest.us": [
+      {
+        "source": "international",
+        "source_id": "Discovery+.Dummy.us"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DiscoveryChannelPacific.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DiscoveryChannel.ca"
+      }
+    ],
+    "magnolianetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Magnolia.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MagnoliaNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MagnoliaNetwork.ca"
+      }
+    ],
+    "eentertainment.us": [
+      {
+        "source": "international",
+        "source_id": "E!.ENTERTAINMENT.be"
+      },
+      {
+        "source": "usa2",
+        "source_id": "EEntertainmentTelevision.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "E!Entertainment.za"
+      }
+    ],
+    "EP": [
+      {
+        "source": "international",
+        "source_id": "E!.ENTERTAINMENT.be"
+      },
+      {
+        "source": "usa2",
+        "source_id": "EEntertainmentTelevision.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "E!Entertainment.za"
+      }
+    ],
+    "ewtn.us": [
+      {
+        "source": "international",
+        "source_id": "EWTN.co"
+      },
+      {
+        "source": "usa2",
+        "source_id": "EWTN.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "EWTN.ca"
+      }
+    ],
+    "foodnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Food.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FoodNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "FoodNetwork.ca"
+      }
+    ],
+    "FOODP": [
+      {
+        "source": "international",
+        "source_id": "Food.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FoodNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "FoodNetwork.ca"
+      }
+    ],
+    "freeform.us": [
+      {
+        "source": "international",
+        "source_id": "Freeform.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Freeform.us"
+      }
+    ],
+    "FREFRMP": [
+      {
+        "source": "international",
+        "source_id": "Freeform.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Freeform.us"
+      }
+    ],
+    "fusetv.us": [
+      {
+        "source": "international",
+        "source_id": "Fuse.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Fuse.us"
+      }
+    ],
+    "fyi.us": [
+      {
+        "source": "usa2",
+        "source_id": "FYIPacific.us"
+      }
+    ],
+    "pursuitchannel.us": [
+      {
+        "source": "international",
+        "source_id": "Pursuit.Channel.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "PursuitChannel.us"
+      }
+    ],
+    "qvc.us": [
+      {
+        "source": "international",
+        "source_id": "QVC.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "QVC.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "QVC.uk"
+      }
+    ],
+    "RAII": [
+      {
+        "source": "international",
+        "source_id": "Rai.Italia.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "RaiItalia.us"
+      }
+    ],
+    "reelzchannel.us": [
+      {
+        "source": "international",
+        "source_id": "ReelzChannel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ReelzChannel.us"
+      }
+    ],
+    "retroplex.us": [
+      {
+        "source": "international",
+        "source_id": "RetroPlex.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "RetroPlex.us"
+      }
+    ],
+    "revolt.us": [
+      {
+        "source": "international",
+        "source_id": "Revolt.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Revolt.us"
+      }
+    ],
+    "rfdtv.us": [
+      {
+        "source": "international",
+        "source_id": "RFD.TV.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "RFDTV.us"
+      }
+    ],
+    "smithsonianchannel.us": [
+      {
+        "source": "international",
+        "source_id": "Smithsonian.Channel.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SmithsonianChannel.ca"
+      }
+    ],
+    "syfy.us": [
+      {
+        "source": "international",
+        "source_id": "Syfy.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Syfy.us"
+      }
+    ],
+    "tastemade.us": [
+      {
+        "source": "international",
+        "source_id": "Tastemade.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Tastemade.us"
+      }
+    ],
+    "tbs.us": [
+      {
+        "source": "international",
+        "source_id": "TBS.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TBS.us"
+      }
+    ],
+    "thecowboychannel.us": [
+      {
+        "source": "international",
+        "source_id": "The.Cowboy.Channel.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TheCowboyChannel.us"
+      }
+    ],
+    "weatherchannel.us": [
+      {
+        "source": "international",
+        "source_id": "The.Weather.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TheWeatherChannel.us"
+      }
+    ],
+    "tlc.us": [
+      {
+        "source": "international",
+        "source_id": "TLC.HD.(US).us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TLC.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TLC.au"
+      }
+    ],
+    "tnt.us": [
+      {
+        "source": "international",
+        "source_id": "TNT.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TNT.us"
+      }
+    ],
+    "tntpacific.us": [
+      {
+        "source": "international",
+        "source_id": "TNT.HD.(Pacific).us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TNTPacific.us"
+      }
+    ],
+    "andtv.us": [
+      {
+        "source": "international",
+        "source_id": "Travel.TV.bg"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TheTravelChannelPacific.us"
+      }
+    ],
+    "travel.us": [
+      {
+        "source": "international",
+        "source_id": "Travel.TV.bg"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TheTravelChannelPacific.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TravelChannel.za"
+      }
+    ],
+    "travelwest.us": [
+      {
+        "source": "international",
+        "source_id": "TravelChannel.au"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TravelChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TravelChannel.za"
+      }
+    ],
+    "trutv.us": [
+      {
+        "source": "international",
+        "source_id": "truTV.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "truTV.us"
+      }
+    ],
+    "tvone.us": [
+      {
+        "source": "international",
+        "source_id": "TV.ONE.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TVOne.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TVOne.uk"
+      }
+    ],
+    "tvlandeast.us": [
+      {
+        "source": "usa2",
+        "source_id": "TVLand.us"
+      }
+    ],
+    "KTXA": [
+      {
+        "source": "international",
+        "source_id": "KTXA-DT.us_locals1"
+      }
+    ],
+    "uptv.us": [
+      {
+        "source": "international",
+        "source_id": "UPtv.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "UP.us"
+      }
+    ],
+    "usanetwork.us": [
+      {
+        "source": "international",
+        "source_id": "USA.Network.HD.ca2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "USANetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "USANetwork.ca"
+      }
+    ],
+    "vice.us": [
+      {
+        "source": "international",
+        "source_id": "Vice.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Vice.us"
+      }
+    ],
+    "wapaamerica.us": [
+      {
+        "source": "international",
+        "source_id": "WAPA.America.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "WAPAAmerica.us"
+      }
+    ],
+    "wetv.us": [
+      {
+        "source": "international",
+        "source_id": "WE.tv.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "WeTV.us"
+      }
+    ],
+    "newsnation.us": [
+      {
+        "source": "international",
+        "source_id": "NewsNation.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NewsNation.us"
+      }
+    ],
+    "cspan.us": [
+      {
+        "source": "international",
+        "source_id": "CSPAN.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CSPAN.us"
+      }
+    ],
+    "cspan2.us": [
+      {
+        "source": "international",
+        "source_id": "CSPAN2.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CSPAN2.us"
+      }
+    ],
+    "cnninternational.us": [
+      {
+        "source": "international",
+        "source_id": "CNN.International.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CNNinternational.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CNNInternational.ca"
+      }
+    ],
+    "logo.us": [
+      {
+        "source": "international",
+        "source_id": "Logo.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Logo.us"
+      }
+    ],
+    "5starmax.us": [
+      {
+        "source": "international",
+        "source_id": "5.StarMAX.HD.East.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CinemaxClassics.us"
+      }
+    ],
+    "actionmax.us": [
+      {
+        "source": "international",
+        "source_id": "ActionMAX.HD.us2"
+      }
+    ],
+    "actionmaxpacific.us": [
+      {
+        "source": "international",
+        "source_id": "Cinemax.Action.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CinemaxAction.us"
+      }
+    ],
+    "cinemax.us": [
+      {
+        "source": "international",
+        "source_id": "Cinemax.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CineMAX.us"
+      }
+    ],
+    "moremax.us": [
+      {
+        "source": "international",
+        "source_id": "Cinemax.Hits.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CinemaxHits.us"
+      }
+    ],
+    "moremaxpacific.us": [
+      {
+        "source": "international",
+        "source_id": "Cinemax.Hits.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CinemaxHits.us"
+      }
+    ],
+    "cinemaxpasific.us": [
+      {
+        "source": "international",
+        "source_id": "Cinemax.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CineMAX.us"
+      }
+    ],
+    "mgm.us": [
+      {
+        "source": "international",
+        "source_id": "MGM+.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MGM+.us"
+      }
+    ],
+    "mgmdrivein.us": [
+      {
+        "source": "international",
+        "source_id": "MGM+.Drive-In.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MGM+DriveIn.us"
+      }
+    ],
+    "mgmmarquee.us": [
+      {
+        "source": "international",
+        "source_id": "MGM+.Marquee.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MGM+Marquee.us"
+      }
+    ],
+    "mgmhits.us": [
+      {
+        "source": "international",
+        "source_id": "MGM+.Hits.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MGM+Hits.us"
+      }
+    ],
+    "fx.us": [
+      {
+        "source": "international",
+        "source_id": "FX.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FX.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "FX.ca"
+      }
+    ],
+    "fxx.us": [
+      {
+        "source": "international",
+        "source_id": "FXX.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FXX.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "FXX.ca"
+      }
+    ],
+    "hbo2.us": [
+      {
+        "source": "international",
+        "source_id": "HBO2.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HBOHits.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "HBO2.ca"
+      }
+    ],
+    "hbocomedy.us": [
+      {
+        "source": "international",
+        "source_id": "HBO.Comedy.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HBOComedy.us"
+      }
+    ],
+    "hbo.us": [
+      {
+        "source": "international",
+        "source_id": "HBO.East.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HBO.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "HBO.nz"
+      }
+    ],
+    "hbosignature.us": [
+      {
+        "source": "international",
+        "source_id": "HBO.Signature.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HBODrama.us"
+      }
+    ],
+    "hbowest.us": [
+      {
+        "source": "international",
+        "source_id": "HBO.East.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HBO.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "HBO.nz"
+      }
+    ],
+    "hbozone.us": [
+      {
+        "source": "international",
+        "source_id": "HBO.Zone.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HBOMovies.us"
+      }
+    ],
+    "showtime2.us": [
+      {
+        "source": "international",
+        "source_id": "Showtime.2.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Showtime2.us"
+      }
+    ],
+    "showtime.us": [
+      {
+        "source": "international",
+        "source_id": "Paramount+.with.Showtime.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Paramount+withShowtime.us"
+      }
+    ],
+    "showtimeextreme.us": [
+      {
+        "source": "international",
+        "source_id": "Showtime.Extreme.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ShowtimeExtreme.us"
+      }
+    ],
+    "showtimefamilyzone.us": [
+      {
+        "source": "international",
+        "source_id": "Showtime.Familyzone.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ShowtimeFamilyzone.us"
+      }
+    ],
+    "showtimenext.us": [
+      {
+        "source": "international",
+        "source_id": "Showtime.Next.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ShowtimeNext.us"
+      }
+    ],
+    "showtimeshowcase.us": [
+      {
+        "source": "international",
+        "source_id": "Showtime.Showcase.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ShowtimeShowcase.us"
+      }
+    ],
+    "showtimewest.us": [
+      {
+        "source": "international",
+        "source_id": "Paramount+.with.Showtime.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Paramount+withShowtime.us"
+      }
+    ],
+    "showtimewomen.us": [
+      {
+        "source": "international",
+        "source_id": "Showtime.Women.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ShowtimeWomen.us"
+      }
+    ],
+    "sony.us": [
+      {
+        "source": "international",
+        "source_id": "Sony.Movie.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "SonyMovieChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SONYTV.uk"
+      }
+    ],
+    "starzcinema.us": [
+      {
+        "source": "international",
+        "source_id": "Starz.Cinema.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StarzCinema.us"
+      }
+    ],
+    "starzcomedy.us": [
+      {
+        "source": "international",
+        "source_id": "Starz.Comedy.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StarzComedy.us"
+      }
+    ],
+    "starz.us": [
+      {
+        "source": "international",
+        "source_id": "Starz.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Starz.us"
+      }
+    ],
+    "starzencoreaction.us": [
+      {
+        "source": "international",
+        "source_id": "Starz.Encore.Action.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StarzEncoreAction.us"
+      }
+    ],
+    "starzencoreblack.us": [
+      {
+        "source": "international",
+        "source_id": "Starz.Encore.Black.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StarzEncoreBlack.us"
+      }
+    ],
+    "starzencoreclassics.us": [
+      {
+        "source": "international",
+        "source_id": "Starz.Encore.Classic.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StarzEncoreClassic.us"
+      }
+    ],
+    "starzencore.us": [
+      {
+        "source": "international",
+        "source_id": "Starz.Encore.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StarzEncore.us"
+      }
+    ],
+    "starzedge.us": [
+      {
+        "source": "international",
+        "source_id": "Starz.Edge.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StarzEdge.us"
+      }
+    ],
+    "starzencorefamily.us": [
+      {
+        "source": "international",
+        "source_id": "Starz.Encore.Family.SD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StarzEncoreFamily.us"
+      }
+    ],
+    "starzencoresuspense.us": [
+      {
+        "source": "international",
+        "source_id": "Starz.Encore.Suspense.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StarzEncoreSuspense.us"
+      }
+    ],
+    "starzencorewest.us": [
+      {
+        "source": "international",
+        "source_id": "Starz.Encore.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StarzEncore.us"
+      }
+    ],
+    "starzencorewesterns.us": [
+      {
+        "source": "international",
+        "source_id": "Starz.Encore.Westerns.SD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StarzEncoreWesterns.us"
+      }
+    ],
+    "starzinblack.us": [
+      {
+        "source": "international",
+        "source_id": "Starz.in.Black.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StarzInBlack.us"
+      }
+    ],
+    "starzkidsfamily.us": [
+      {
+        "source": "usa2",
+        "source_id": "StarzKids.us"
+      }
+    ],
+    "starzwest.us": [
+      {
+        "source": "international",
+        "source_id": "Starz.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Starz.us"
+      }
+    ],
+    "sundancetv.us": [
+      {
+        "source": "international",
+        "source_id": "SundanceTV.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "SundanceTV.us"
+      }
+    ],
+    "gettv.us": [
+      {
+        "source": "international",
+        "source_id": "plex.tv.GET.plex"
+      }
+    ],
+    "gameshownetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Game.Show.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "GameShowNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GameShowNetwork.ca"
+      }
+    ],
+    "hallmark.us": [
+      {
+        "source": "international",
+        "source_id": "Hallmark.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HallmarkChannel.us"
+      }
+    ],
+    "hallmarkfamily.us": [
+      {
+        "source": "international",
+        "source_id": "Hallmark.Family.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HallmarkFamily.us"
+      }
+    ],
+    "hallmarkmoviesmysteries.us": [
+      {
+        "source": "usa2",
+        "source_id": "HallmarkMystery.us"
+      }
+    ],
+    "hgtv.us": [
+      {
+        "source": "international",
+        "source_id": "HGTV.au"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HGTV.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "HGTV.ca"
+      }
+    ],
+    "historychannel.us": [
+      {
+        "source": "international",
+        "source_id": "History.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HistoryChannelPacific.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "History.ca"
+      }
+    ],
+    "independentfilmchannel.us": [
+      {
+        "source": "international",
+        "source_id": "IFC.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "IFC.us"
+      }
+    ],
+    "insp.us": [
+      {
+        "source": "international",
+        "source_id": "INSP.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "INSP.us"
+      }
+    ],
+    "investigationdiscovery.us": [
+      {
+        "source": "international",
+        "source_id": "Investigation.Discovery.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "InvestigationDiscovery.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "InvestigationDiscovery.au"
+      }
+    ],
+    "lafftv.us": [
+      {
+        "source": "international",
+        "source_id": "Laff.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Laff.us"
+      }
+    ],
+    "lawandcrime.us": [
+      {
+        "source": "international",
+        "source_id": "Law.and.Crime.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "LawAndCrime.us"
+      }
+    ],
+    "lifetimenetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Lifetime.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Lifetime.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Lifetime.ca"
+      }
+    ],
+    "metv.us": [
+      {
+        "source": "usa2",
+        "source_id": "MeTV.us"
+      }
+    ],
+    "natgeo.us": [
+      {
+        "source": "international",
+        "source_id": "NAT.GEO.co"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NationalGeographicPacific.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NationalGeographic.ca"
+      }
+    ],
+    "natgeowild.us": [
+      {
+        "source": "international",
+        "source_id": "Nat.Geo.Wild.bg"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NationalGeographicWild.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NationalGeographicWild.ca"
+      }
+    ],
+    "oprahwinfreynetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Oprah.Winfrey.Network.HD.us2"
+      }
+    ],
+    "outdoorchannel.us": [
+      {
+        "source": "international",
+        "source_id": "Outdoor.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "OutdoorChannel.us"
+      }
+    ],
+    "outsidetv.us": [
+      {
+        "source": "international",
+        "source_id": "plex.tv.Outside.plex"
+      }
+    ],
+    "ovation.us": [
+      {
+        "source": "international",
+        "source_id": "Ovation.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "OvationTV.us"
+      }
+    ],
+    "oxygen.us": [
+      {
+        "source": "international",
+        "source_id": "Oxygen.au"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Oxygen.us"
+      }
+    ],
+    "paramountnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Paramount.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ParamountNetwork.us"
+      }
+    ],
+    "nflnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "NFL.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NFLNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NFLNetwork.ca"
+      }
+    ],
+    "babyfirst.us": [
+      {
+        "source": "international",
+        "source_id": "BabyFirst.TV.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BabyFirst.us"
+      }
+    ],
+    "boomerang.us": [
+      {
+        "source": "international",
+        "source_id": "Boomerang.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Boomerang.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Boomerang.ca"
+      }
+    ],
+    "cartoonnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Cartoon.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CartoonNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CartoonNetwork.ca"
+      }
+    ],
+    "disneychannel.us": [
+      {
+        "source": "international",
+        "source_id": "Disney.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DisneyChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DisneyChannel.ca"
+      }
+    ],
+    "DisneyChannelwest.us": [
+      {
+        "source": "international",
+        "source_id": "Disney.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DisneyChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DisneyChannel.ca"
+      }
+    ],
+    "disneyjunior.us": [
+      {
+        "source": "international",
+        "source_id": "Disney.Junior.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DisneyJunior.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DisneyJunior.za"
+      }
+    ],
+    "disneyxd.us": [
+      {
+        "source": "international",
+        "source_id": "Disney.XD.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DisneyXD.us"
+      }
+    ],
+    "pbskids.us": [
+      {
+        "source": "international",
+        "source_id": "PBS.KIDS.HD.us2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "PBSKids.za"
+      }
+    ],
+    "nickjr.us": [
+      {
+        "source": "international",
+        "source_id": "Nick.Jr.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NickJr.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NickJr.uk"
+      },
+      {
+        "source": "iptv_epg_custom2",
+        "source_id": "NickJr..se"
+      }
+    ],
+    "teennick.us": [
+      {
+        "source": "international",
+        "source_id": "Teen.Nick.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TeenNick.us"
+      }
+    ],
+    "nicktoons.us": [
+      {
+        "source": "international",
+        "source_id": "Nicktoons.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Nicktoons.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Nicktoons.uk"
+      }
+    ],
+    "nickelodeon.us": [
+      {
+        "source": "international",
+        "source_id": "Nickelodeon.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Nickelodeon.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Nickelodeon.uk"
+      }
+    ],
+    "cnnespanol.us": [
+      {
+        "source": "international",
+        "source_id": "CNN.En.Español.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CNNespanol.us"
+      }
+    ],
+    "discoveryfamilia.us": [
+      {
+        "source": "usa2",
+        "source_id": "DiscoveryFamiliaEnEspanol.us"
+      }
+    ],
+    "foxdeportes.us": [
+      {
+        "source": "international",
+        "source_id": "Fox.Deportes.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FoxDeportes.us"
+      }
+    ],
+    "antena3.es": [
+      {
+        "source": "international",
+        "source_id": "Antena.3.es"
+      }
+    ],
+    "atreseries.es": [
+      {
+        "source": "international",
+        "source_id": "Atreseries.es"
+      }
+    ],
+    "bandamax.us": [
+      {
+        "source": "international",
+        "source_id": "Bandamax.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Bandamax.us"
+      }
+    ],
+    "TRECE": [
+      {
+        "source": "international",
+        "source_id": "TRECE.es"
+      }
+    ],
+    "goltv.us": [
+      {
+        "source": "usa2",
+        "source_id": "GOLTVespanol.us"
+      }
+    ],
+    "la1.es": [
+      {
+        "source": "international",
+        "source_id": "La.1.es"
+      }
+    ],
+    "la1catalunya.es": [
+      {
+        "source": "international",
+        "source_id": "La.1.Catalunya.es"
+      }
+    ],
+    "la2.es": [
+      {
+        "source": "international",
+        "source_id": "La.2.es"
+      }
+    ],
+    "neox.es": [
+      {
+        "source": "international",
+        "source_id": "Neox.es"
+      }
+    ],
+    "nova.es": [
+      {
+        "source": "international",
+        "source_id": "Nova.es"
+      }
+    ],
+    "NTN24": [
+      {
+        "source": "international",
+        "source_id": "NTN24.co"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NTN24.us"
+      }
+    ],
+    "rtpi.us": [
+      {
+        "source": "international",
+        "source_id": "RTPI.fr"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "RTPI.za"
+      }
+    ],
+    "telehit.us": [
+      {
+        "source": "international",
+        "source_id": "TELEHIT.HD.uy"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TeleHit.us"
+      }
+    ],
+    "lmn.us": [
+      {
+        "source": "international",
+        "source_id": "LMN.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "LifetimeMovieNetworkPacific.us"
+      }
+    ],
+    "cbssportsnetworkusa.us": [
+      {
+        "source": "international",
+        "source_id": "CBS.Sports.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CBSSportsNetwork.us"
+      }
+    ],
+    "foxbusiness.us": [
+      {
+        "source": "international",
+        "source_id": "Fox.Business.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FoxBusiness.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "FoxBusinessNews.ca"
+      }
+    ],
+    "foxsoccerplus.us": [
+      {
+        "source": "international",
+        "source_id": "Fox.Soccer.Plus.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FoxSoccerPlus.us"
+      }
+    ],
+    "betjams.us": [
+      {
+        "source": "international",
+        "source_id": "BET.Jams.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BETJams.us"
+      }
+    ],
+    "betsoul.us": [
+      {
+        "source": "international",
+        "source_id": "BET.Soul.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BETSOUL.us"
+      }
+    ],
+    "cmt.us": [
+      {
+        "source": "international",
+        "source_id": "CMT.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CMT.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CMT.ca"
+      }
+    ],
+    "mtv.us": [
+      {
+        "source": "international",
+        "source_id": "MTV.at"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MTV.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MTV.uk"
+      }
+    ],
+    "mtvlive.us": [
+      {
+        "source": "international",
+        "source_id": "MTVLIVE.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MTVLive.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MTVLive.uk"
+      }
+    ],
+    "mtvu.us": [
+      {
+        "source": "international",
+        "source_id": "mtv-U.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "mtvU.us"
+      }
+    ],
+    "mtv2.us": [
+      {
+        "source": "usa2",
+        "source_id": "MTV2.us"
+      }
+    ],
+    "mtvclassic.us": [
+      {
+        "source": "international",
+        "source_id": "MTV.Classic.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MTVClassic.us"
+      }
+    ],
+    "mexicanal.us": [
+      {
+        "source": "international",
+        "source_id": "Mexicanal.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Mexicanal.us"
+      }
+    ],
+    "musicchoice.us": [
+      {
+        "source": "international",
+        "source_id": "Music.Choice.Dummy.us"
+      }
+    ],
+    "espn.us": [
+      {
+        "source": "international",
+        "source_id": "ESPN+.Dummy.us"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ESPN.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ESPN.au"
+      }
+    ],
+    "nflredzone.us": [
+      {
+        "source": "international",
+        "source_id": "NFL.RedZone.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NFLRedZone.us"
+      }
+    ],
+    "N12HV": [
+      {
+        "source": "international",
+        "source_id": "News.12.Hudson.Valley.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "News12HudsonValley.us"
+      }
+    ],
+    "telemundo.us": [
+      {
+        "source": "international",
+        "source_id": "Telemundo.co"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Telemundo.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Telemundo.za"
+      }
+    ],
+    "cnn.us": [
+      {
+        "source": "international",
+        "source_id": "CNN.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CNN.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CNN.au"
+      }
+    ],
+    "foxsports1.us": [
+      {
+        "source": "usa2",
+        "source_id": "FoxSports1.us"
+      }
+    ],
+    "foxsports2.us": [
+      {
+        "source": "usa2",
+        "source_id": "FoxSports2.us"
+      }
+    ],
+    "spacecityhomenetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Space.City.Home.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "SpaceCityHomeNetwork.us"
+      }
+    ],
+    "accnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "ACC.Network.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ACCNetwork.us"
+      }
+    ],
+    "beinsports.us": [
+      {
+        "source": "international",
+        "source_id": "beIN.Sports.USA.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "beINSports.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "beINSports.ca"
+      }
+    ],
+    "beinsports6.us": [
+      {
+        "source": "international",
+        "source_id": "beIN.SPORTS.6.hk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "beINSPORTS6.us"
+      }
+    ],
+    "beinsports7.us": [
+      {
+        "source": "usa2",
+        "source_id": "beINSPORTS7.us"
+      }
+    ],
+    "bigtennetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Big.Ten.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BigTen.us"
+      }
+    ],
+    "espn2.us": [
+      {
+        "source": "international",
+        "source_id": "ESPN2.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ESPN2.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ESPN2.au"
+      }
+    ],
+    "espnu.us": [
+      {
+        "source": "international",
+        "source_id": "ESPNU.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ESPNU.us"
+      }
+    ],
+    "msg2.us": [
+      {
+        "source": "international",
+        "source_id": "MSG2.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MSG2.us"
+      }
+    ],
+    "golfchannel.us": [
+      {
+        "source": "international",
+        "source_id": "Golf.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "GolfChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GolfChannel.ca"
+      }
+    ],
+    "nbcsportsbayarea.us": [
+      {
+        "source": "international",
+        "source_id": "NBC.Sports.Bay.Area.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NBCSportsBayArea.us"
+      }
+    ],
+    "nbcsportsboston.us": [
+      {
+        "source": "international",
+        "source_id": "NBC.Sports.Boston.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NBCSportsBoston.us"
+      }
+    ],
+    "a3cine.us": [
+      {
+        "source": "international",
+        "source_id": "A3CINE..uy"
+      },
+      {
+        "source": "usa2",
+        "source_id": "A3Cine.us"
+      }
+    ],
+    "nbcsportsphiladelphia.us": [
+      {
+        "source": "international",
+        "source_id": "NBC.Sports.Philadelphia.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NBCSportsPhiladelphia.us"
+      }
+    ],
+    "newenglandsportsnetworkplus.us": [
+      {
+        "source": "usa2",
+        "source_id": "NESNplus.us"
+      }
+    ],
+    "sportsmanchannel.us": [
+      {
+        "source": "international",
+        "source_id": "Sportsman.Channel.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "SportsmanChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SportsmanChannel.ca"
+      }
+    ],
+    "stadium.us": [
+      {
+        "source": "international",
+        "source_id": "plex.tv.Stadium.plex"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Stadium.us"
+      }
+    ],
+    "tennischannel.us": [
+      {
+        "source": "international",
+        "source_id": "Tennis.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TennisChannel.us"
+      }
+    ],
+    "wfnfishing.us": [
+      {
+        "source": "international",
+        "source_id": "World.Fishing.Network.HD.(US).us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "WorldFishingNetwork.us"
+      }
+    ],
+    "spectrumsportsnetla.us": [
+      {
+        "source": "international",
+        "source_id": "Spectrum.SportsNet.LA.Dodgers.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "SpectrumSportsNetLADodgers.us"
+      }
+    ],
+    "beinsportespanol.us": [
+      {
+        "source": "usa2",
+        "source_id": "beINSportsEnEspanol.us"
+      }
+    ],
+    "beinsports5.us": [
+      {
+        "source": "international",
+        "source_id": "beIN.SPORTS.5.hk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "beINSPORTS5.us"
+      }
+    ],
+    "360northanchorage.us": [
+      {
+        "source": "international",
+        "source_id": "beIN.SPORTS.6.hk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "beINSPORTS6.us"
+      }
+    ],
+    "beinsports8.us": [
+      {
+        "source": "usa2",
+        "source_id": "beINSPORTS8.us"
+      }
+    ],
+    "vh1.us": [
+      {
+        "source": "international",
+        "source_id": "VH1.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "VH1.us"
+      }
+    ],
+    "masn.us": [
+      {
+        "source": "usa2",
+        "source_id": "MASN.us"
+      }
+    ],
+    "newenglandsportsnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "New.England.Sports.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NESN.us"
+      }
+    ],
+    "telemundoksts.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoKSTS.us"
+      }
+    ],
+    "heroesandiconstv.us": [
+      {
+        "source": "usa2",
+        "source_id": "HeroesAndIconsNetwork.us"
+      }
+    ],
+    "24Kitchen.rs": [
+      {
+        "source": "international",
+        "source_id": "24Kitchen.rs"
+      }
+    ],
+    "W24.at": [
+      {
+        "source": "international",
+        "source_id": "W24.at"
+      },
+      {
+        "source": "iptv_epg_custom2",
+        "source_id": "W24.at"
+      }
+    ],
+    "marqueesportsnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Marquee.Sports.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MarqueeSports.us"
+      }
+    ],
+    "WUTB.us": [
+      {
+        "source": "international",
+        "source_id": "WUTB-DT.us_locals1"
+      }
+    ],
+    "24Kitchen.pt": [
+      {
+        "source": "international",
+        "source_id": "24Kitchen.HD.pt"
+      }
+    ],
+    "newsmax.us": [
+      {
+        "source": "international",
+        "source_id": "Newsmax.us"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NewsmaxTV.us"
+      }
+    ],
+    "msnbc.us": [
+      {
+        "source": "international",
+        "source_id": "MSNBC.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MSNOW.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MSNBC.ca"
+      }
+    ],
+    "cgtn.us": [
+      {
+        "source": "international",
+        "source_id": "CGTN.ae"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CGTN.au"
+      }
+    ],
+    "sportsnetpittsburgh.us": [
+      {
+        "source": "international",
+        "source_id": "SportsNet.Pittsburgh.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "SportsNetPittsburgh.us"
+      }
+    ],
+    "poptv.us": [
+      {
+        "source": "usa2",
+        "source_id": "POP.us"
+      }
+    ],
+    "babytv.es": [
+      {
+        "source": "international",
+        "source_id": "BabyTV.es"
+      }
+    ],
+    "CBSWBZ.us": [
+      {
+        "source": "usa2",
+        "source_id": "CBSWBZ.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CBSWBZ-East.ca"
+      }
+    ],
+    "shortstv.us": [
+      {
+        "source": "international",
+        "source_id": "Shorts.TV.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ShortsTV.us"
+      }
+    ],
+    "aljazeera.uk": [
+      {
+        "source": "international",
+        "source_id": "Al.Jazeera.HD.ae"
+      },
+      {
+        "source": "usa2",
+        "source_id": "AlJazeera.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "AlJazeera.au"
+      }
+    ],
+    "telemundowsns.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoWSNS.us"
+      }
+    ],
+    "telemundoktmd.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoKTMD.us"
+      }
+    ],
+    "telemundokblr.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoKBLR.us"
+      }
+    ],
+    "telemundownju.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoWNJU.us"
+      }
+    ],
+    "telemundoktaz.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoKTAZ.us"
+      }
+    ],
+    "yesnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Yes.Network.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "YesNetwork.us"
+      }
+    ],
+    "nbcsportscaliforniaplus.us": [
+      {
+        "source": "international",
+        "source_id": "NBC.Sports.California.Plus.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NBCSportsCaliforniaPlus.us"
+      }
+    ],
+    "monumentalsportsnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Monumental.Sports.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MonumentalSportsNetwork.us"
+      }
+    ],
+    "natgeomundo.us": [
+      {
+        "source": "international",
+        "source_id": "Nat.Geo.Mundo.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NatGeoMundo.us"
+      }
+    ],
+    "qvc2.us": [
+      {
+        "source": "international",
+        "source_id": "QVC2.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "QVC2.us"
+      }
+    ],
+    "foxkhon.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXKHON.us"
+      }
+    ],
+    "foxwjbk.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXWJBK.us"
+      }
+    ],
+    "foxkdfw.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXKDFW.us"
+      }
+    ],
+    "foxkvvu.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXKVVU.us"
+      }
+    ],
+    "foxwaga.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXWAGA.us"
+      }
+    ],
+    "foxwnyw.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXWNYW.us"
+      }
+    ],
+    "foxwttg.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXWTTG.us"
+      }
+    ],
+    "foxkswb.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXKSWB.us"
+      }
+    ],
+    "foxwiti.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXWITI.us"
+      }
+    ],
+    "foxwjw.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXWJW.us"
+      }
+    ],
+    "foxwvue.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXWVUE.us"
+      }
+    ],
+    "foxkmsp.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXKMSP.us"
+      }
+    ],
+    "foxkcpq.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXKCPQ.us"
+      }
+    ],
+    "foxwtvt.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXWTVT.us"
+      }
+    ],
+    "foxwztv.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXWZTV.us"
+      }
+    ],
+    "foxwxix.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXWXIX.us"
+      }
+    ],
+    "foxkriv.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXKRIV.us"
+      }
+    ],
+    "foxkabb.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXKABB.us"
+      }
+    ],
+    "foxwtxf.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXWTXF.us"
+      }
+    ],
+    "foxwofl.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXWOFL.us"
+      }
+    ],
+    "foxktxl.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXKTXL.us"
+      }
+    ],
+    "foxwfxb.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXWFXB.us"
+      }
+    ],
+    "foxwbff.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXWBFF.us"
+      }
+    ],
+    "foxwpgh.us": [
+      {
+        "source": "usa2",
+        "source_id": "FOXWPGH.us"
+      }
+    ],
+    "abcwsb.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWSB.us"
+      }
+    ],
+    "abcwmar.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWMAR.us"
+      }
+    ],
+    "abcwear.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWEAR.us"
+      }
+    ],
+    "abckitv.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCKITV.us"
+      }
+    ],
+    "abckomo.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCKOMO.us"
+      }
+    ],
+    "abcktvx.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCKTVX.us"
+      }
+    ],
+    "abcwtae.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWTAE.us"
+      }
+    ],
+    "abcwcvb.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWCVB.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ABCWCVB-East.ca"
+      }
+    ],
+    "abcwews.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWEWS.us"
+      }
+    ],
+    "abcwpvi.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWPVI.us"
+      }
+    ],
+    "abcwrtv.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWRTV.us"
+      }
+    ],
+    "abckmiz.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCKMIZ.us"
+      }
+    ],
+    "abcwabc.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWABC.us"
+      }
+    ],
+    "abcwjla.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWJLA.us"
+      }
+    ],
+    "abcwkbw.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWKBW.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ABCWKBW.ca"
+      }
+    ],
+    "abcwzvn.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWZVN.us"
+      }
+    ],
+    "abcwcpo.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWCPO.us"
+      }
+    ],
+    "abcwftv.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWFTV.us"
+      }
+    ],
+    "abckgtv.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCKGTV.us"
+      }
+    ],
+    "abcksat.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCKSAT.us"
+      }
+    ],
+    "abcwisn.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWISN.us"
+      }
+    ],
+    "KMIZ": [
+      {
+        "source": "international",
+        "source_id": "KMIZ-DT.us_locals1"
+      }
+    ],
+    "abckgo.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCKGO.us"
+      }
+    ],
+    "abckvue.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCKVUE.us"
+      }
+    ],
+    "WKOW": [
+      {
+        "source": "international",
+        "source_id": "WKOW-DT.us_locals1"
+      }
+    ],
+    "KDFI": [
+      {
+        "source": "international",
+        "source_id": "KDFI-DT.us_locals1"
+      }
+    ],
+    "pbswuft.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSWUFT.us"
+      }
+    ],
+    "pbswned.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSWNED.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "PBSWNED.ca"
+      }
+    ],
+    "telemundoktmw.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoKTMW.us"
+      }
+    ],
+    "telemundokuan.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoKUAN.us"
+      }
+    ],
+    "telemundowtmo.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoWTMO.us"
+      }
+    ],
+    "telemundokcso.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoKCSO.us"
+      }
+    ],
+    "telemundowwdt.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoWWDT.us"
+      }
+    ],
+    "nbckjrh.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCKJRH.us"
+      }
+    ],
+    "nbckprc.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCKPRC.us"
+      }
+    ],
+    "nbckcra.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCKCRA.us"
+      }
+    ],
+    "nbcwtmj.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWTMJ.us"
+      }
+    ],
+    "nbckxas.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCKXAS.us"
+      }
+    ],
+    "nbcwcsh.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWCSH.us"
+      }
+    ],
+    "nbcwdsu.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWDSU.us"
+      }
+    ],
+    "nbcwfla.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWFLA.us"
+      }
+    ],
+    "nbcwlio.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWLIO.us"
+      }
+    ],
+    "nbckare.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCKARE.us"
+      }
+    ],
+    "nbckkco.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCKKCO.us"
+      }
+    ],
+    "nbcwbal.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWBAL.us"
+      }
+    ],
+    "nbcwpxi.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWPXI.us"
+      }
+    ],
+    "nbcwxia.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWXIA.us"
+      }
+    ],
+    "nbcwjfw.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWJFW.us"
+      }
+    ],
+    "nbcwtlv.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWTLV.us"
+      }
+    ],
+    "nbckhnl.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCKHNL.us"
+      }
+    ],
+    "nbcweau.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWEAU.us"
+      }
+    ],
+    "nbcwhiz.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWHIZ.us"
+      }
+    ],
+    "nbcwcnc.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWCNC.us"
+      }
+    ],
+    "nbcknsd.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCKNSD.us"
+      }
+    ],
+    "wcbs.us": [
+      {
+        "source": "international",
+        "source_id": "WCBS-LD.us_locals1"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CBSNews.us"
+      }
+    ],
+    "nbcksnv.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCKSNV.us"
+      }
+    ],
+    "nbcwnbc.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWNBC.us"
+      }
+    ],
+    "nbcwdiv.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWDIV.us"
+      }
+    ],
+    "nbcking.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCKING.us"
+      }
+    ],
+    "nbcwsaz.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWSAZ.us"
+      }
+    ],
+    "abcwbko.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWBKO.us"
+      }
+    ],
+    "nbcwoai.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWOAI.us"
+      }
+    ],
+    "abcketv.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCKETV.us"
+      }
+    ],
+    "abcwsyx.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWSYX.us"
+      }
+    ],
+    "abcwwsb.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWWSB.us"
+      }
+    ],
+    "abcwkrn.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWKRN.us"
+      }
+    ],
+    "abckxtv.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCKXTV.us"
+      }
+    ],
+    "abckstp.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCKSTP.us"
+      }
+    ],
+    "abcktnv.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCKTNV.us"
+      }
+    ],
+    "abcwlos.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWLOS.us"
+      }
+    ],
+    "abcwbrz.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWBRZ.us"
+      }
+    ],
+    "foxnews.us": [
+      {
+        "source": "international",
+        "source_id": "FoxNews.au"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FoxNewsChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "FoxNews.au"
+      }
+    ],
+    "metvwjlp.us": [
+      {
+        "source": "usa2",
+        "source_id": "METVWJLP.us"
+      }
+    ],
+    "nbcwave.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWAVE.us"
+      }
+    ],
+    "nbcwkyc.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWKYC.us"
+      }
+    ],
+    "pbswucf.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSWUCF.us"
+      }
+    ],
+    "pbskqed.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSKQED.us"
+      }
+    ],
+    "pbskcts.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSKCTS.us"
+      }
+    ],
+    "WEDU": [
+      {
+        "source": "international",
+        "source_id": "WEDU-DT.us_locals1"
+      }
+    ],
+    "pbswhut.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSWHUT.us"
+      }
+    ],
+    "pbskvie.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSKVIE.us"
+      }
+    ],
+    "WCNY": [
+      {
+        "source": "international",
+        "source_id": "WCNY-DT.us_locals1"
+      }
+    ],
+    "WMHT": [
+      {
+        "source": "international",
+        "source_id": "WMHT-DT.us_locals1"
+      }
+    ],
+    "pbswgcu.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSWGCU.us"
+      }
+    ],
+    "pbswgte.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSWGTE.us"
+      }
+    ],
+    "pbsmpt.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSMPT.us"
+      }
+    ],
+    "pbsweta.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSWETA.us"
+      }
+    ],
+    "pbswetp.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSWETP.us"
+      }
+    ],
+    "cinesony.us": [
+      {
+        "source": "usa2",
+        "source_id": "CineSONY.us"
+      }
+    ],
+    "shoxbet.us": [
+      {
+        "source": "international",
+        "source_id": "SHO.x.BET.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "SHOxBET.us"
+      }
+    ],
+    "turnerclassicmovies.us": [
+      {
+        "source": "international",
+        "source_id": "Turner.Classic.Movies.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TCM.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TCM.ca"
+      }
+    ],
+    "freespeechnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Free.Speech.TV.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FreeSpeechTV.us"
+      }
+    ],
+    "abcwate.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWATE.us"
+      }
+    ],
+    "abcwtvg.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWTVG.us"
+      }
+    ],
+    "trinitybroadcastingnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Trinity.Broadcasting.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TBN.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TBN.uk"
+      }
+    ],
+    "univisiontlnovelas.us": [
+      {
+        "source": "international",
+        "source_id": "Univision.TL.Novelas.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "UnivisionTLnovelas.us"
+      }
+    ],
+    "galavision.us": [
+      {
+        "source": "usa2",
+        "source_id": "Galavision.us"
+      }
+    ],
+    "cnbc.us": [
+      {
+        "source": "international",
+        "source_id": "CNBC.us"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CNBC.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CNBC.au"
+      }
+    ],
+    "nbcwesh.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWESH.us"
+      }
+    ],
+    "telemundokhrr.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoKHRR.us"
+      }
+    ],
+    "telemundokvea.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoKVEA.us"
+      }
+    ],
+    "justicecentral.us": [
+      {
+        "source": "international",
+        "source_id": "Justice.Central.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "JusticeCentral.us"
+      }
+    ],
+    "WQAD": [
+      {
+        "source": "international",
+        "source_id": "WQAD-DT.us_locals1"
+      }
+    ],
+    "grio.us": [
+      {
+        "source": "international",
+        "source_id": "The.Grio.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TheGrio.us"
+      }
+    ],
+    "tmc.us": [
+      {
+        "source": "international",
+        "source_id": "The.Movie.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TheMovieChannel.us"
+      }
+    ],
+    "pbswfyi.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSWFYI.us"
+      }
+    ],
+    "pbskcpt.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSKCPT.us"
+      }
+    ],
+    "pbskued.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSKUED.us"
+      }
+    ],
+    "abcwbay.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWBAY.us"
+      }
+    ],
+    "abcwsoc.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWSOC.us"
+      }
+    ],
+    "starttv.us": [
+      {
+        "source": "international",
+        "source_id": "START.gr"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StartTV.us"
+      }
+    ],
+    "willowcricket.us": [
+      {
+        "source": "international",
+        "source_id": "Willow.Cricket.HD.us2"
+      }
+    ],
+    "homeshoppingnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Home.Shopping.Network.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HSN.us"
+      }
+    ],
+    "ALTSPRT": [
+      {
+        "source": "international",
+        "source_id": "Altitude.Sports.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "AltitudeSports.us"
+      }
+    ],
+    "3abn.us": [
+      {
+        "source": "international",
+        "source_id": "3ABN.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "3ABN.us"
+      }
+    ],
+    "telemundokvda.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoKVDA.us"
+      }
+    ],
+    "REVEL": [
+      {
+        "source": "international",
+        "source_id": "revelation.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "revelation.uk"
+      }
+    ],
+    "indieplex.us": [
+      {
+        "source": "international",
+        "source_id": "IndiePlex.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "IndiePlex.us"
+      }
+    ],
+    "movieplex.us": [
+      {
+        "source": "international",
+        "source_id": "MoviePlex.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MoviePlex.us"
+      }
+    ],
+    "telemundowneu.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoWNEU.us"
+      }
+    ],
+    "telemundoknso.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoKNSO.us"
+      }
+    ],
+    "abckesq.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCKESQ.us"
+      }
+    ],
+    "spectrumsportsnet.us": [
+      {
+        "source": "international",
+        "source_id": "Spectrum.SportsNet.Lakers.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "SpectrumSportsNetLALakers.us"
+      }
+    ],
+    "dogtv.us": [
+      {
+        "source": "international",
+        "source_id": "DOG.TV.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DogTV.us"
+      }
+    ],
+    "telemundowriw.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoWRIW.us"
+      }
+    ],
+    "rootsportsnorthwest.us": [
+      {
+        "source": "international",
+        "source_id": "ROOT.Sports.Northwest.HD.us2"
+      }
+    ],
+    "pbswpbt.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSWPBT.us"
+      }
+    ],
+    "cleo.us": [
+      {
+        "source": "international",
+        "source_id": "Cleo.TV.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CleoTV.us"
+      }
+    ],
+    "fubosportsnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "plex.tv.Fubo.Sports.Network.plex"
+      },
+      {
+        "source": "usa2",
+        "source_id": "fuboSportsNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "fuboSportsNetwork.ca"
+      }
+    ],
+    "daystar.us": [
+      {
+        "source": "international",
+        "source_id": "Daystar.us"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DAYSTAR.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Daystar.au"
+      }
+    ],
+    "nrb.us": [
+      {
+        "source": "international",
+        "source_id": "NRB.TV.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NRBTV.us"
+      }
+    ],
+    "NOW": [
+      {
+        "source": "international",
+        "source_id": "NOW.tr"
+      }
+    ],
+    "SPOGRID": [
+      {
+        "source": "international",
+        "source_id": "SportsGrid.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "SportsGrid.us"
+      }
+    ],
+    "kcoy.us": [
+      {
+        "source": "international",
+        "source_id": "KCOY-DT.us_locals1"
+      }
+    ],
+    "I24NEWA": [
+      {
+        "source": "international",
+        "source_id": "i24.News.ch"
+      },
+      {
+        "source": "usa2",
+        "source_id": "i24News.us"
+      }
+    ],
+    "telemundowktb.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoWKTB.us"
+      }
+    ],
+    "jewelrytelevision.us": [
+      {
+        "source": "international",
+        "source_id": "Jewelry.Television.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "JewelryTelevision.us"
+      }
+    ],
+    "militaryhistory.us": [
+      {
+        "source": "usa2",
+        "source_id": "MilitaryHistoryChannel.us"
+      }
+    ],
+    "KGUN": [
+      {
+        "source": "international",
+        "source_id": "KGUN-DT.us_locals1"
+      }
+    ],
+    "pbswtvs.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSWTVS.us"
+      }
+    ],
+    "ELECNOW": [
+      {
+        "source": "international",
+        "source_id": "plex.tv.Electric.Now.plex"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ElectricNow.us"
+      }
+    ],
+    "hdnetmovies.us": [
+      {
+        "source": "international",
+        "source_id": "HDNet.Movies.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HDNetMovies.us"
+      }
+    ],
+    "kezi.us": [
+      {
+        "source": "international",
+        "source_id": "KEZI-DT.us_locals1"
+      }
+    ],
+    "abcwday.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWDAY.us"
+      }
+    ],
+    "abcwdhn.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWDHN.us"
+      }
+    ],
+    "abcwivt.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWIVT.us"
+      }
+    ],
+    "lifetimerealwomen.us": [
+      {
+        "source": "international",
+        "source_id": "Lifetime.Real.Women.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "LifetimeRealWomen.us"
+      }
+    ],
+    "beinsportsxtra.us": [
+      {
+        "source": "international",
+        "source_id": "beINSportsXtra.au"
+      },
+      {
+        "source": "usa2",
+        "source_id": "beINSportsXtra.us"
+      }
+    ],
+    "IWN": [
+      {
+        "source": "international",
+        "source_id": "InfoWars.DUMMY.us"
+      },
+      {
+        "source": "usa2",
+        "source_id": "InfoWars.us"
+      }
+    ],
+    "rootsportsnorthwestplus.us": [
+      {
+        "source": "international",
+        "source_id": "Root.Sports.Northwest.Plus.us2"
+      }
+    ],
+    "nbcwluc.us": [
+      {
+        "source": "usa2",
+        "source_id": "NBCWLUC.us"
+      }
+    ],
+    "CLUBTV": [
+      {
+        "source": "international",
+        "source_id": "CLUBBING.TV.lu"
+      }
+    ],
+    "CMDXSTR": [
+      {
+        "source": "international",
+        "source_id": "plex.tv.Comedy.Dynamics.plex"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ComedyDynamics.us"
+      }
+    ],
+    "HORSEC": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "HorseAndCountry.uk"
+      }
+    ],
+    "INSIUHD": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Insight.au"
+      }
+    ],
+    "lonestar.us": [
+      {
+        "source": "international",
+        "source_id": "plex.tv.Lone.Star.plex"
+      }
+    ],
+    "REVRY": [
+      {
+        "source": "international",
+        "source_id": "Revry.distro"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Revry.us"
+      }
+    ],
+    "BYUTV": [
+      {
+        "source": "usa2",
+        "source_id": "BYUtv.us"
+      }
+    ],
+    "PTVUKGU": [
+      {
+        "source": "international",
+        "source_id": "Gusto.TV.us"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Gusto.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Gusto.ca"
+      }
+    ],
+    "telemundokxtx.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoKXTX.us"
+      }
+    ],
+    "ionplus.us": [
+      {
+        "source": "international",
+        "source_id": "plex.tv.ION.Plus.plex"
+      },
+      {
+        "source": "usa2",
+        "source_id": "IONPlus.us"
+      }
+    ],
+    "nickmusic.us": [
+      {
+        "source": "international",
+        "source_id": "Nick.Music.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NickMusic.us"
+      }
+    ],
+    "weathernation.us": [
+      {
+        "source": "international",
+        "source_id": "Weather.Nation.TV.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "WeatherNationTV.us"
+      }
+    ],
+    "pbskbdi.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSKBDI.us"
+      }
+    ],
+    "hiyah.us": [
+      {
+        "source": "international",
+        "source_id": "plex.tv.Hi-YAH!.plex"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HI-YAH.us"
+      }
+    ],
+    "abckjud.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCKJUD.us"
+      }
+    ],
+    "telemundowzdc.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoWZDC.us"
+      }
+    ],
+    "telemundokgla.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoKGLA.us"
+      }
+    ],
+    "cornerstonetelevision.us": [
+      {
+        "source": "usa2",
+        "source_id": "CornerstoneTV.us"
+      }
+    ],
+    "abckatv.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCKATV.us"
+      }
+    ],
+    "vh1west.us": [
+      {
+        "source": "international",
+        "source_id": "VH1.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "VH1.us"
+      }
+    ],
+    "SMITHPH": [
+      {
+        "source": "international",
+        "source_id": "Smithsonian.Channel.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SmithsonianChannel.ca"
+      }
+    ],
+    "bouncetv.us": [
+      {
+        "source": "international",
+        "source_id": "Bounce.TV.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BounceTV.us"
+      }
+    ],
+    "dabl.us": [
+      {
+        "source": "international",
+        "source_id": "Dabl.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Dabl.us"
+      }
+    ],
+    "ion.us": [
+      {
+        "source": "international",
+        "source_id": "plex.tv.ION.plex"
+      },
+      {
+        "source": "usa2",
+        "source_id": "IonTV.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ionTV.uk"
+      }
+    ],
+    "pasiones.us": [
+      {
+        "source": "international",
+        "source_id": "Pasiones.TV.US.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Pasiones.us"
+      }
+    ],
+    "estrella.us": [
+      {
+        "source": "international",
+        "source_id": "Estrella.TV.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "EstrellaTV.us"
+      }
+    ],
+    "hln.us": [
+      {
+        "source": "international",
+        "source_id": "HLN.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HLN.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "HLN.ca"
+      }
+    ],
+    "bbcamerica.us": [
+      {
+        "source": "international",
+        "source_id": "BBC.America.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BBCAmerica.us"
+      }
+    ],
+    "cnbcworld.us": [
+      {
+        "source": "international",
+        "source_id": "CNBC.World.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CNBCWorld.us"
+      }
+    ],
+    "bbcworldnewsnorthamerica.us": [
+      {
+        "source": "international",
+        "source_id": "BBC.World.News.Dummy.us"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BBCWorldNews.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BBCWorldNews.ca"
+      }
+    ],
+    "bloombergtv.us": [
+      {
+        "source": "international",
+        "source_id": "Bloomberg.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Bloomberg.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Bloomberg.uk"
+      }
+    ],
+    "newsy.us": [
+      {
+        "source": "international",
+        "source_id": "Newsy.us2"
+      }
+    ],
+    "fightnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "Fight.Network.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FightNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TheFightNetwork.ca"
+      }
+    ],
+    "truecrimenetwork.us": [
+      {
+        "source": "usa2",
+        "source_id": "TrueCrimeNetwork.us"
+      }
+    ],
+    "pbswgbh.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSWGBH.us"
+      }
+    ],
+    "grit.us": [
+      {
+        "source": "international",
+        "source_id": "Grit.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Grit.us"
+      }
+    ],
+    "elgourmet.us": [
+      {
+        "source": "international",
+        "source_id": "El.Gourmet.amcchannels.es"
+      }
+    ],
+    "cbnnews.us": [
+      {
+        "source": "usa2",
+        "source_id": "CBNNews.us"
+      }
+    ],
+    "abcwtok.us": [
+      {
+        "source": "usa2",
+        "source_id": "ABCWTOK.us"
+      }
+    ],
+    "shoxbetpacific.us": [
+      {
+        "source": "international",
+        "source_id": "SHO.x.BET.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "SHOxBETPacific.us"
+      }
+    ],
+    "nickelodeonpacific.us": [
+      {
+        "source": "international",
+        "source_id": "Nickelodeon.(Pacific).us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NickelodeonPacific.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Nickelodeon.uk"
+      }
+    ],
+    "Univision.us": [
+      {
+        "source": "international",
+        "source_id": "UNIVISION.HD.uy"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Univision.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Univision.ca"
+      }
+    ],
+    "telemundokasa.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoKASA.us"
+      }
+    ],
+    "amcplus.us": [
+      {
+        "source": "international",
+        "source_id": "AMC+.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "AMCPlus.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "AMC.ca"
+      }
+    ],
+    "KAET": [
+      {
+        "source": "international",
+        "source_id": "KAET-DT.us_locals1"
+      }
+    ],
+    "pbswyes.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSWYES.us"
+      }
+    ],
+    "catchycomedy.us": [
+      {
+        "source": "international",
+        "source_id": "Catchy.Comedy.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CatchyComedy.us"
+      }
+    ],
+    "catholictv.us": [
+      {
+        "source": "usa2",
+        "source_id": "CatholicTV.us"
+      }
+    ],
+    "fetv.us": [
+      {
+        "source": "usa2",
+        "source_id": "FETV.us"
+      }
+    ],
+    "RIDETV": [
+      {
+        "source": "international",
+        "source_id": "Ride.TV.Dummy.us"
+      }
+    ],
+    "pixltv.us": [
+      {
+        "source": "international",
+        "source_id": "PixL.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "PixL.us"
+      }
+    ],
+    "wbki.us": [
+      {
+        "source": "international",
+        "source_id": "WBKI-DT.us_locals1"
+      }
+    ],
+    "tvlandwest.us": [
+      {
+        "source": "international",
+        "source_id": "TV.Land.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TVLandPacific.us"
+      }
+    ],
+    "gbnews.uk": [
+      {
+        "source": "international",
+        "source_id": "GBNews.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GBNews.uk"
+      }
+    ],
+    "hbocomedypacific.us": [
+      {
+        "source": "international",
+        "source_id": "HBO.Comedy.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HBOComedyPacific.us"
+      }
+    ],
+    "hbozonepacific.us": [
+      {
+        "source": "international",
+        "source_id": "HBO.Movies.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HBOMovies.us"
+      }
+    ],
+    "secnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "SEC.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "SECNetwork.us"
+      }
+    ],
+    "pbswqed.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSWQED.us"
+      }
+    ],
+    "telemundowwsi.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoWWSI.us"
+      }
+    ],
+    "charge.us": [
+      {
+        "source": "international",
+        "source_id": "CHARGE!.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Charge!.us"
+      }
+    ],
+    "cbskdka.us": [
+      {
+        "source": "usa2",
+        "source_id": "CBSKDKA.us"
+      }
+    ],
+    "CBSWBBM.us": [
+      {
+        "source": "usa2",
+        "source_id": "CBSWBBM.us"
+      }
+    ],
+    "mgmpacific.us": [
+      {
+        "source": "international",
+        "source_id": "MGM+.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MGM+Pacific.us"
+      }
+    ],
+    "comedytv.us": [
+      {
+        "source": "international",
+        "source_id": "Comedy.TV.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ComedyTV.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Comedy.au"
+      }
+    ],
+    "cspan3.us": [
+      {
+        "source": "international",
+        "source_id": "CSPAN3.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CSPAN3.us"
+      }
+    ],
+    "telemundoktdo.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoKTDO.us"
+      }
+    ],
+    "hsn2.us": [
+      {
+        "source": "international",
+        "source_id": "HSN2.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HSN2.us"
+      }
+    ],
+    "WUAB.us": [
+      {
+        "source": "international",
+        "source_id": "WUAB-DT.us_locals1"
+      }
+    ],
+    "cmtmusic.us": [
+      {
+        "source": "usa2",
+        "source_id": "CMTMusic.us"
+      }
+    ],
+    "24Kitchen.tr": [
+      {
+        "source": "international",
+        "source_id": "24KITCHEN.tr"
+      }
+    ],
+    "hbo2pacific.us": [
+      {
+        "source": "international",
+        "source_id": "HBO2.(Pacific).us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HBOHits.us"
+      }
+    ],
+    "wfmz.us": [
+      {
+        "source": "international",
+        "source_id": "WFMZ-LD.us_locals1"
+      }
+    ],
+    "awe.us": [
+      {
+        "source": "international",
+        "source_id": "AWE.ae"
+      },
+      {
+        "source": "usa2",
+        "source_id": "AWE.us"
+      }
+    ],
+    "espndeportes.us": [
+      {
+        "source": "international",
+        "source_id": "ESPN.Deportes.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ESPNDeportes.us"
+      }
+    ],
+    "nbcsportscalifornia.us": [
+      {
+        "source": "international",
+        "source_id": "NBC.Sports.California.SAT.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NBCSportsCalifornia.us"
+      }
+    ],
+    "msgsnplus.us": [
+      {
+        "source": "usa2",
+        "source_id": "MSGSNZone1.us"
+      }
+    ],
+    "nbcsportsphiladelphiaplus.us": [
+      {
+        "source": "international",
+        "source_id": "NBC.Sports.Philadelphia.Plus.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NBCSportsPhiladelphiaPlus.us"
+      }
+    ],
+    "nhlnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "NHL.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NHLNetwork.us"
+      }
+    ],
+    "msg.us": [
+      {
+        "source": "usa2",
+        "source_id": "MSGZone1.us"
+      }
+    ],
+    "screenpixwesterns.us": [
+      {
+        "source": "international",
+        "source_id": "ScreenPix.Westerns.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ScreenPixWesterns.us"
+      }
+    ],
+    "screenpix.us": [
+      {
+        "source": "international",
+        "source_id": "ScreenPix.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ScreenPix.us"
+      }
+    ],
+    "screenpixaction.us": [
+      {
+        "source": "international",
+        "source_id": "ScreenPix.Action.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ScreenPixAction.us"
+      }
+    ],
+    "pbskpbs.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSKPBS.us"
+      }
+    ],
+    "tbspacific.us": [
+      {
+        "source": "international",
+        "source_id": "TBS.HD.(Pacific).us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TBSPacific.us"
+      }
+    ],
+    "blazetv.us": [
+      {
+        "source": "international",
+        "source_id": "Blaze.TV.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BlazeTV.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Blaze.uk"
+      }
+    ],
+    "ktvk.us": [
+      {
+        "source": "international",
+        "source_id": "KTVK-DT.us_locals1"
+      }
+    ],
+    "discoveryvelocity.us": [
+      {
+        "source": "international",
+        "source_id": "CTV.Speed.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVSpeed.ca"
+      }
+    ],
+    "scrippsnews.us": [
+      {
+        "source": "international",
+        "source_id": "Scripps.News.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ScrippsNews.us"
+      }
+    ],
+    "screenpixvoices.us": [
+      {
+        "source": "international",
+        "source_id": "ScreenPix.Voices.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ScreenPixVoices.us"
+      }
+    ],
+    "ionmystery.us": [
+      {
+        "source": "international",
+        "source_id": "ION.Mystery.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "IonMystery.us"
+      }
+    ],
+    "telexitos.us": [
+      {
+        "source": "usa2",
+        "source_id": "TeleXitos.us"
+      }
+    ],
+    "betgospel.us": [
+      {
+        "source": "international",
+        "source_id": "BET.GOSPEL.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BETGospel.us"
+      }
+    ],
+    "newsmax2.us": [
+      {
+        "source": "international",
+        "source_id": "plex.tv.Newsmax2.plex"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Newsmax2.us"
+      }
+    ],
+    "wcct.us": [
+      {
+        "source": "international",
+        "source_id": "WCCT-DT.us_locals1"
+      }
+    ],
+    "nbatv.us": [
+      {
+        "source": "international",
+        "source_id": "NBA.TV.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NBAtv.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NBATV.ca"
+      }
+    ],
+    "fandueltv.us": [
+      {
+        "source": "international",
+        "source_id": "FanDuel.TV.us"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FanDuelTV.us"
+      }
+    ],
+    "fanduelracing.us": [
+      {
+        "source": "international",
+        "source_id": "Fanduel.Racing.us"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FanDuelRacing.us"
+      }
+    ],
+    "antennatv.us": [
+      {
+        "source": "international",
+        "source_id": "Antenna.TV.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "AntennaTV.us"
+      }
+    ],
+    "olympicchannel.us": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "OlympicChannel.ca"
+      }
+    ],
+    "movies.us": [
+      {
+        "source": "international",
+        "source_id": "Movies!.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Movies!.us"
+      }
+    ],
+    "allblkgems.us": [
+      {
+        "source": "international",
+        "source_id": "plex.tv.ALLBLK.Gems.plex"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ALLBLKGems.us"
+      }
+    ],
+    "chsn.us": [
+      {
+        "source": "usa2",
+        "source_id": "ChicagoSportsNetwork.us"
+      }
+    ],
+    "pbswnjt.us": [
+      {
+        "source": "usa2",
+        "source_id": "PBSWNJT.us"
+      }
+    ],
+    "meetvtoons.us": [
+      {
+        "source": "international",
+        "source_id": "MeTV.Toons.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MeTvToons.us"
+      }
+    ],
+    "metvplus.us": [
+      {
+        "source": "international",
+        "source_id": "MeTV.Plus.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MeTV+.us"
+      }
+    ],
+    "t2.us": [
+      {
+        "source": "international",
+        "source_id": "ČT2.cz"
+      }
+    ],
+    "telemundowrmd.us": [
+      {
+        "source": "usa2",
+        "source_id": "TelemundoWRMD.us"
+      }
+    ],
+    "kron.us": [
+      {
+        "source": "international",
+        "source_id": "KRON-DT.us_locals1"
+      }
+    ],
+    "vsin.us": [
+      {
+        "source": "usa2",
+        "source_id": "VSIN.us"
+      }
+    ],
+    "thecountrynetwork.us": [
+      {
+        "source": "usa2",
+        "source_id": "TheCountryNetwork.us"
+      }
+    ],
+    "ballysportssun.us": [
+      {
+        "source": "international",
+        "source_id": "Fanduel.Sports.Sun.HD.us"
+      }
+    ],
+    "mlbnetwork.us": [
+      {
+        "source": "international",
+        "source_id": "MLB.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MLBNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MLBNetwork.ca"
+      }
+    ],
+    "mlbstrikezone.us": [
+      {
+        "source": "usa2",
+        "source_id": "MLBStrikeZone.us"
+      }
+    ],
+    "dazn1.uk": [
+      {
+        "source": "international",
+        "source_id": "DAZN.1.be"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DAZN1.uk"
+      }
+    ],
+    "aande.ca": [
+      {
+        "source": "international",
+        "source_id": "A.and.E.HD.East.us2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "AandE.ca"
+      }
+    ],
+    "aptn.ca": [
+      {
+        "source": "international",
+        "source_id": "Aboriginal.Peoples.Television.Network.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "APTN.ca"
+      }
+    ],
+    "amc.ca": [
+      {
+        "source": "international",
+        "source_id": "AMC+.amcchannels.es"
+      },
+      {
+        "source": "usa2",
+        "source_id": "AMC.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "AMC.ca"
+      }
+    ],
+    "amitele.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "AMI-tele.ca"
+      }
+    ],
+    "bbcearth.ca": [
+      {
+        "source": "international",
+        "source_id": "BBC.Earth.ca2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BBCEarth.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BBCEarth.ca"
+      }
+    ],
+    "bbcworld.ca": [
+      {
+        "source": "international",
+        "source_id": "BBC.World.cy"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BBCWorldNews.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BBCWorldNews.ca"
+      }
+    ],
+    "beinsport.ca": [
+      {
+        "source": "international",
+        "source_id": "beIN.Sports.HD.ae"
+      },
+      {
+        "source": "usa2",
+        "source_id": "beINSports.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "beINSports.ca"
+      }
+    ],
+    "bnn.ca": [
+      {
+        "source": "international",
+        "source_id": "BNN.Bloomberg.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BNNBloomberg.ca"
+      }
+    ],
+    "savoirmedia.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SavoirMedia-CFTU.ca"
+      }
+    ],
+    "cartoonnetwork.ca": [
+      {
+        "source": "international",
+        "source_id": "CARTOON.NETWORK.at"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CartoonNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CartoonNetwork.ca"
+      }
+    ],
+    "cbccalgary.ca": [
+      {
+        "source": "international",
+        "source_id": "CBC.Calgary.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CBCCalgary-CBRT.ca"
+      }
+    ],
+    "cbcedmonton.ca": [
+      {
+        "source": "international",
+        "source_id": "CBC.Edmonton.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CBCEdmonton-CBXT.ca"
+      }
+    ],
+    "cbchalifax.ca": [
+      {
+        "source": "international",
+        "source_id": "CBC.Halifax.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CBCHalifax-CBHT.ca"
+      }
+    ],
+    "cbcmontreal.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CBCMontreal-CBMT.ca"
+      }
+    ],
+    "cbcnews.ca": [
+      {
+        "source": "international",
+        "source_id": "CBC.News.Network.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CBCNewsNetwork.ca"
+      }
+    ],
+    "cbcottawa.ca": [
+      {
+        "source": "international",
+        "source_id": "CBC.Ottawa.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CBCOttawa-CBOT.ca"
+      }
+    ],
+    "cbccbnt.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CBCStJohns-CBNT.ca"
+      }
+    ],
+    "cbctoronto.ca": [
+      {
+        "source": "international",
+        "source_id": "CBC.Toronto.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CBCToronto-CBLT.ca"
+      }
+    ],
+    "cbcvancouver.ca": [
+      {
+        "source": "international",
+        "source_id": "CBC.Vancouver.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CBCVancouver-CBUT.ca"
+      }
+    ],
+    "CBC.ca": [
+      {
+        "source": "international",
+        "source_id": "CBC.ae"
+      }
+    ],
+    "cbcwinnipeg.ca": [
+      {
+        "source": "international",
+        "source_id": "CBC.Winnipeg.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CBCWinnipeg-CBWT.ca"
+      }
+    ],
+    "citytvmontrealqc.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CityTvMontreal-CJNT.ca"
+      }
+    ],
+    "cmt.ca": [
+      {
+        "source": "international",
+        "source_id": "CMT.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CMT.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CMT.ca"
+      }
+    ],
+    "cnn.ca": [
+      {
+        "source": "international",
+        "source_id": "CNN.HD.ca2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CNN.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CNN.ca"
+      }
+    ],
+    "cnninternationalna.ca": [
+      {
+        "source": "international",
+        "source_id": "CNN.International.ca2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CNNinternational.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CNNInternational.ca"
+      }
+    ],
+    "cookingchannel.ca": [
+      {
+        "source": "international",
+        "source_id": "Cooking.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CookingChannel.us"
+      }
+    ],
+    "cottagelife.ca": [
+      {
+        "source": "international",
+        "source_id": "Cottage.Life.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CottageLife.ca"
+      }
+    ],
+    "cpac.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CPAC.ca"
+      }
+    ],
+    "crave1.ca": [
+      {
+        "source": "international",
+        "source_id": "Crave.1.West.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Crave1.ca"
+      }
+    ],
+    "crave2.ca": [
+      {
+        "source": "international",
+        "source_id": "Crave2.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Crave2.ca"
+      }
+    ],
+    "crave3.ca": [
+      {
+        "source": "international",
+        "source_id": "Crave.3.West.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Crave3.ca"
+      }
+    ],
+    "crave4.ca": [
+      {
+        "source": "international",
+        "source_id": "Crave4.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Crave4.ca"
+      }
+    ],
+    "crimeinvestigation.ca": [
+      {
+        "source": "international",
+        "source_id": "CRIME.+.INVESTIGATION.at"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CrimeandInvestigationNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CrimePlusInvestigation.ca"
+      }
+    ],
+    "ctvkitchener.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVKitchener-CKCO.ca"
+      }
+    ],
+    "ctv2ottawa.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTV2Ottawa-CHRO.ca"
+      }
+    ],
+    "ctvcomedyeast.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVComedyChannel.ca"
+      }
+    ],
+    "ctvdramachannel.ca": [
+      {
+        "source": "international",
+        "source_id": "CTV.DRAMA.CHANNEL.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVDramaChannel.ca"
+      }
+    ],
+    "ctvnews.ca": [
+      {
+        "source": "international",
+        "source_id": "CTV.News.Channel.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVNewsChannel.ca"
+      }
+    ],
+    "ctvscifichannel.ca": [
+      {
+        "source": "international",
+        "source_id": "CTV.SCI-FI.CHANNEL.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVSciFiChannel.ca"
+      }
+    ],
+    "ctvtoronto.ca": [
+      {
+        "source": "international",
+        "source_id": "CTV.Toronto.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVToronto-CFTO.ca"
+      }
+    ],
+    "ctvvancouver.ca": [
+      {
+        "source": "international",
+        "source_id": "CTV.Vancouver.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVVancouver-CIVT.ca"
+      }
+    ],
+    "daystar.ca": [
+      {
+        "source": "international",
+        "source_id": "Daystar.au"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DAYSTAR.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Daystar.ca"
+      }
+    ],
+    "dejaview.ca": [
+      {
+        "source": "international",
+        "source_id": "Deja.View.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DejaView.ca"
+      }
+    ],
+    "discoverychannel.ca": [
+      {
+        "source": "international",
+        "source_id": "Discovery.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DiscoveryChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DiscoveryChannel.ca"
+      }
+    ],
+    "discoveryscience.ca": [
+      {
+        "source": "international",
+        "source_id": "CTV.Nature.HD.ca2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ScienceChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVNature.ca"
+      }
+    ],
+    "magnolianetwork.ca": [
+      {
+        "source": "international",
+        "source_id": "Magnolia.Network.ca2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MagnoliaNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MagnoliaNetwork.ca"
+      }
+    ],
+    "dtour.ca": [
+      {
+        "source": "international",
+        "source_id": "DTOUR.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DTOUR.ca"
+      }
+    ],
+    "eentertainment.ca": [
+      {
+        "source": "international",
+        "source_id": "E!.ENTERTAINMENT.be"
+      },
+      {
+        "source": "usa2",
+        "source_id": "EEntertainmentTelevision.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "E!Entertainment.za"
+      }
+    ],
+    "familychannel.ca": [
+      {
+        "source": "international",
+        "source_id": "Family.HD.al"
+      }
+    ],
+    "fightnetwork.ca": [
+      {
+        "source": "international",
+        "source_id": "plex.tv.Fight.Network.plex"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FightNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TheFightNetwork.ca"
+      }
+    ],
+    "flavournetwork.ca": [
+      {
+        "source": "international",
+        "source_id": "Flavour.Network.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "FlavourNetwork.ca"
+      }
+    ],
+    "foxsportsracing.ca": [
+      {
+        "source": "international",
+        "source_id": "Fox.Sports.Racing.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "FoxSportsRacing.ca"
+      }
+    ],
+    "fx.ca": [
+      {
+        "source": "international",
+        "source_id": "FX.HD.ca2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FX.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "FX.ca"
+      }
+    ],
+    "fxx.ca": [
+      {
+        "source": "international",
+        "source_id": "FXX.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FXX.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "FXX.ca"
+      }
+    ],
+    "gameshownetwork.ca": [
+      {
+        "source": "international",
+        "source_id": "Game.Show.Network.HD.ca2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "GameShowNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GameShowNetwork.ca"
+      }
+    ],
+    "gameplus.ca": [
+      {
+        "source": "international",
+        "source_id": "Game.TV.ch"
+      },
+      {
+        "source": "usa2",
+        "source_id": "GamePlus.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GAMEPLUS.ca"
+      }
+    ],
+    "globaldurham.ca": [
+      {
+        "source": "international",
+        "source_id": "Global.Durham.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GlobalDurham-CHEXTV2.ca"
+      }
+    ],
+    "globalhalifaxcihf.ca": [
+      {
+        "source": "international",
+        "source_id": "Global.Maritimes.ca2"
+      }
+    ],
+    "globaltoronto.ca": [
+      {
+        "source": "international",
+        "source_id": "Global.Toronto.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GlobalToronto-CIII.ca"
+      }
+    ],
+    "GolfChannel.us": [
+      {
+        "source": "international",
+        "source_id": "Golf.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "GolfChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GolfChannel.ca"
+      }
+    ],
+    "history2.ca": [
+      {
+        "source": "international",
+        "source_id": "HISTORY.2.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "HISTORY2.ca"
+      }
+    ],
+    "hbo.ca": [
+      {
+        "source": "international",
+        "source_id": "HBO.bg"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HBO.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "HBO1.ca"
+      }
+    ],
+    "hbo2.ca": [
+      {
+        "source": "international",
+        "source_id": "HBO.2.br"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "HBO2.ca"
+      }
+    ],
+    "homenetwork.ca": [
+      {
+        "source": "international",
+        "source_id": "Home.Network.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "HomeNetwork.ca"
+      }
+    ],
+    "historia.ca": [
+      {
+        "source": "international",
+        "source_id": "Historia.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Historia.ca"
+      }
+    ],
+    "historychannel.ca": [
+      {
+        "source": "international",
+        "source_id": "History.Channel.br"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HistoryChannelPacific.us"
+      }
+    ],
+    "hln.ca": [
+      {
+        "source": "international",
+        "source_id": "HLN.HD.ca2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HLN.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "HLN.ca"
+      }
+    ],
+    "investigationdiscovery.ca": [
+      {
+        "source": "international",
+        "source_id": "Investigation.Discovery.ca2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "InvestigationDiscovery.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "InvestigationDiscovery.ca"
+      }
+    ],
+    "lifetimetv.ca": [
+      {
+        "source": "international",
+        "source_id": "Lifetime.br"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Lifetime.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Lifetime.ca"
+      }
+    ],
+    "lovenature.ca": [
+      {
+        "source": "international",
+        "source_id": "Love.Nature.ca2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "LoveNature.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "LoveNature.ca"
+      }
+    ],
+    "makeful.ca": [
+      {
+        "source": "international",
+        "source_id": "Makeful.TV.SD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MakefulTV.ca"
+      }
+    ],
+    "movietime.ca": [
+      {
+        "source": "international",
+        "source_id": "MovieTime.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MovieTime.ca"
+      }
+    ],
+    "mtv2.ca": [
+      {
+        "source": "usa2",
+        "source_id": "MTV2.us"
+      }
+    ],
+    "muchmusic.ca": [
+      {
+        "source": "international",
+        "source_id": "Much.Music.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MuchMusic.ca"
+      }
+    ],
+    "natgeo.ca": [
+      {
+        "source": "international",
+        "source_id": "NAT.GEO.co"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NationalGeographicPacific.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NationalGeographic.ca"
+      }
+    ],
+    "natgeowild.ca": [
+      {
+        "source": "international",
+        "source_id": "Nat.Geo.Wild.bg"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NationalGeographicWild.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NationalGeographicWild.ca"
+      }
+    ],
+    "nbatv.ca": [
+      {
+        "source": "international",
+        "source_id": "NBA.SD.cz"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NBAtv.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NBATV.ca"
+      }
+    ],
+    "nflnetworkcanada.ca": [
+      {
+        "source": "international",
+        "source_id": "NFL.Network.gr"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NFLNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NFLNetwork.ca"
+      }
+    ],
+    "nickelodeon.ca": [
+      {
+        "source": "international",
+        "source_id": "NICKELODEON.be"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Nickelodeon.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Nickelodeon.uk"
+      }
+    ],
+    "bravo.ca": [
+      {
+        "source": "international",
+        "source_id": "bravo!.TV.cz"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Bravo.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Bravo.ca"
+      }
+    ],
+    "omni1.ca": [
+      {
+        "source": "international",
+        "source_id": "OMNI1.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Omni1-CFMT.ca"
+      }
+    ],
+    "omni2.ca": [
+      {
+        "source": "international",
+        "source_id": "OMNI2.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Omni2-CJMT.ca"
+      }
+    ],
+    "oprahwinfreynetwork.ca": [
+      {
+        "source": "international",
+        "source_id": "Oprah.Winfrey.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "OWN.us"
+      }
+    ],
+    "paramountnetwork.ca": [
+      {
+        "source": "international",
+        "source_id": "Paramount.Network.es"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ParamountNetwork.us"
+      }
+    ],
+    "peachtree.ca": [
+      {
+        "source": "international",
+        "source_id": "Peachtree.TV.us2"
+      }
+    ],
+    "QVC.it": [
+      {
+        "source": "international",
+        "source_id": "QVC.it"
+      }
+    ],
+    "rds2.ca": [
+      {
+        "source": "international",
+        "source_id": "RDS2.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "RDS2.ca"
+      }
+    ],
+    "rdsinfo.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ReseaudesSportsInfo-RDSI.ca"
+      }
+    ],
+    "seriesplus.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SeriesPlus.ca"
+      }
+    ],
+    "theshoppingchannel.ca": [
+      {
+        "source": "international",
+        "source_id": "Shopping.Dummy.us"
+      }
+    ],
+    "showcase.ca": [
+      {
+        "source": "international",
+        "source_id": "Showcase.au"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ShowtimeShowcasePacific.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Showcase.ca"
+      }
+    ],
+    "silverscreenclassics.ca": [
+      {
+        "source": "international",
+        "source_id": "Silver.Screen.Classics.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SilverScreenClassics.ca"
+      }
+    ],
+    "slice.ca": [
+      {
+        "source": "international",
+        "source_id": "SLICE.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Slice.ca"
+      }
+    ],
+    "sportsnetworld.ca": [
+      {
+        "source": "international",
+        "source_id": "Sportsnet.World.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SportsnetWorld.ca"
+      }
+    ],
+    "starz2.ca": [
+      {
+        "source": "international",
+        "source_id": "STARZ.2.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "STARZ2.ca"
+      }
+    ],
+    "turnerclassicmovies.ca": [
+      {
+        "source": "international",
+        "source_id": "Turner.Classic.Movies.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TCM.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TCM.ca"
+      }
+    ],
+    "teletoon.ca": [
+      {
+        "source": "international",
+        "source_id": "TELETOON.+..be"
+      }
+    ],
+    "tfo.ca": [
+      {
+        "source": "international",
+        "source_id": "TFO.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TFO.ca"
+      }
+    ],
+    "tlc.ca": [
+      {
+        "source": "international",
+        "source_id": "TLC.at"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TLC.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TLC.ca"
+      }
+    ],
+    "sportsnet360.ca": [
+      {
+        "source": "international",
+        "source_id": "Sportsnet.360.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Sportsnet360.ca"
+      }
+    ],
+    "tsn1.ca": [
+      {
+        "source": "international",
+        "source_id": "TSN.1.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TSN1.ca"
+      }
+    ],
+    "tsn4.ca": [
+      {
+        "source": "international",
+        "source_id": "TSN.4.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TSN4.ca"
+      }
+    ],
+    "tvo.ca": [
+      {
+        "source": "international",
+        "source_id": "TVO.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TVOntario-CICA.ca"
+      }
+    ],
+    "tv5.ca": [
+      {
+        "source": "international",
+        "source_id": "TV5.hu"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TV5.ca"
+      }
+    ],
+    "vision.ca": [
+      {
+        "source": "international",
+        "source_id": "Vision.TV.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "VisionTV.ca"
+      }
+    ],
+    "wnetwork.ca": [
+      {
+        "source": "international",
+        "source_id": "W.Network.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "WNetwork.ca"
+      }
+    ],
+    "wgncanada.ca": [
+      {
+        "source": "international",
+        "source_id": "WGN-DT.ca2"
+      }
+    ],
+    "yestv.ca": [
+      {
+        "source": "international",
+        "source_id": "YesTV.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "YesTV.ca"
+      }
+    ],
+    "ytv.ca": [
+      {
+        "source": "international",
+        "source_id": "YTV.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "YTV.ca"
+      }
+    ],
+    "z.ca": [
+      {
+        "source": "international",
+        "source_id": "Z.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Z.ca"
+      }
+    ],
+    "canalvie.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "LeCanalVie.ca"
+      }
+    ],
+    "mediasetitalia.ca": [
+      {
+        "source": "international",
+        "source_id": "Mediaset.Italia.be"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MediaSetItalia.ca"
+      }
+    ],
+    "cp24.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CP24.ca"
+      }
+    ],
+    "adultswim.ca": [
+      {
+        "source": "international",
+        "source_id": "Adult.Swim.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "AdultSwim.ca"
+      }
+    ],
+    "casatv.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CASA.ca"
+      }
+    ],
+    "globalnewsbc1.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GlobalNewsBC1.ca"
+      }
+    ],
+    "smithsonian.ca": [
+      {
+        "source": "international",
+        "source_id": "Smithsonian.Channel.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SmithsonianChannel.ca"
+      }
+    ],
+    "unistv.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "UnisTV.ca"
+      }
+    ],
+    "wild.ca": [
+      {
+        "source": "international",
+        "source_id": "WILD.TV.ca2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "WildWestTV.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "WILDTV.ca"
+      }
+    ],
+    "disneyxd.ca": [
+      {
+        "source": "international",
+        "source_id": "Disney.XD.HD.be"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DisneyXD.us"
+      }
+    ],
+    "disneyjunior.ca": [
+      {
+        "source": "international",
+        "source_id": "Disney.Junior.HD.be"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DisneyJunior.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DisneyJunior.za"
+      }
+    ],
+    "treehouse.ca": [
+      {
+        "source": "international",
+        "source_id": "Treehouse.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Treehouse.ca"
+      }
+    ],
+    "disneychannel.ca": [
+      {
+        "source": "international",
+        "source_id": "Disney.Channel.HD.be"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DisneyChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DisneyChannel.ca"
+      }
+    ],
+    "chch.ca": [
+      {
+        "source": "international",
+        "source_id": "CHCH-DT.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CHCH.ca"
+      }
+    ],
+    "addiktv.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ADDIKTV.ca"
+      }
+    ],
+    "citytvcalgary.ca": [
+      {
+        "source": "international",
+        "source_id": "Citytv.Calgary.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CityTvCalgary-CKAL.ca"
+      }
+    ],
+    "superchannelvault.ca": [
+      {
+        "source": "international",
+        "source_id": "Super.Channel.Vault.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SuperChannelVault.ca"
+      }
+    ],
+    "superchannelfuse.ca": [
+      {
+        "source": "international",
+        "source_id": "Super.Channel.Fuse.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SuperChannelFuse.ca"
+      }
+    ],
+    "tva.ca": [
+      {
+        "source": "international",
+        "source_id": "Téva.fr"
+      }
+    ],
+    "superecran3.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SuperEcran3.ca"
+      }
+    ],
+    "ctv2vancouver.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTV2VancouverVictoria-CIVI.ca"
+      }
+    ],
+    "globaledmonton.ca": [
+      {
+        "source": "international",
+        "source_id": "Global.Edmonton.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GlobalEdmonton-CITV.ca"
+      }
+    ],
+    "2mmaroc.ca": [
+      {
+        "source": "international",
+        "source_id": "2M.Maroc.fr"
+      },
+      {
+        "source": "usa2",
+        "source_id": "WorldFishingNetwork.us"
+      }
+    ],
+    "rdinews.ca": [
+      {
+        "source": "international",
+        "source_id": "ICI.RDI.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ICI-RDI.ca"
+      }
+    ],
+    "superecran.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SuperEcran.ca"
+      }
+    ],
+    "ctvhalifax.ca": [
+      {
+        "source": "international",
+        "source_id": "CTV.Halifax.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVHalifax-CJCH.ca"
+      }
+    ],
+    "zeste.ca": [
+      {
+        "source": "international",
+        "source_id": "Zeste.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Zeste.ca"
+      }
+    ],
+    "ctvwinnipeg.ca": [
+      {
+        "source": "international",
+        "source_id": "CTV.Winnipeg.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVWinnipeg-CKY.ca"
+      }
+    ],
+    "ctvmontreal.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVMontreal-CFCF.ca"
+      }
+    ],
+    "tvasia.ca": [
+      {
+        "source": "usa2",
+        "source_id": "TVAsia.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TVAsia.ca"
+      }
+    ],
+    "ctvcalgary.ca": [
+      {
+        "source": "international",
+        "source_id": "CTV.Calgary.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVCalgary-CFCN.ca"
+      }
+    ],
+    "max.ca": [
+      {
+        "source": "international",
+        "source_id": "Max.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Max.ca"
+      }
+    ],
+    "globalcalgary.ca": [
+      {
+        "source": "international",
+        "source_id": "Global.Calgary.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GlobalCalgary-CICT.ca"
+      }
+    ],
+    "travelxp.ca": [
+      {
+        "source": "international",
+        "source_id": "travelxp.ch"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TravelXP.ca"
+      }
+    ],
+    "ctvlifechannel.ca": [
+      {
+        "source": "international",
+        "source_id": "CTV.LIFE.CHANNEL.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVLifeChannel.ca"
+      }
+    ],
+    "starz1.ca": [
+      {
+        "source": "international",
+        "source_id": "STARZ.1.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "STARZ1.ca"
+      }
+    ],
+    "superecran2.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SuperEcran2.ca"
+      }
+    ],
+    "superecran4.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SuperEcran4.ca"
+      }
+    ],
+    "globalmontreal.ca": [
+      {
+        "source": "international",
+        "source_id": "Global.Montreal.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GlobalMontreal-CKMI.ca"
+      }
+    ],
+    "artv.ca": [
+      {
+        "source": "international",
+        "source_id": "ICI.ARTV.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ICIARTVCanada.ca"
+      }
+    ],
+    "ctvedmonton.ca": [
+      {
+        "source": "international",
+        "source_id": "CTV.Edmonton.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVEdmonton-CFRN.ca"
+      }
+    ],
+    "citytvvancouverqc.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CityTvVancouver-CKVU.ca"
+      }
+    ],
+    "superchannelheartandhome.ca": [
+      {
+        "source": "international",
+        "source_id": "Super.Channel.Heart.and.Home.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SuperChannelHeartandHome.ca"
+      }
+    ],
+    "ginxesportstvcanada.ca": [
+      {
+        "source": "international",
+        "source_id": "GINX.eSports.TV.fr"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GINXeSportsTV.uk"
+      }
+    ],
+    "citytvwinnipeg.ca": [
+      {
+        "source": "international",
+        "source_id": "Citytv.Winnipeg.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CityTvWinnipeg-CHMI.ca"
+      }
+    ],
+    "tln.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TLN.ca"
+      }
+    ],
+    "themiraclechannel.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TheMiracleChannel.ca"
+      }
+    ],
+    "investigation.ca": [
+      {
+        "source": "international",
+        "source_id": "Investigation.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Investigation.ca"
+      }
+    ],
+    "fairchild.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "FairchildToronto.ca"
+      }
+    ],
+    "fairchild2.ca": [
+      {
+        "source": "international",
+        "source_id": "Fairchild.2.SD.ca2"
+      }
+    ],
+    "hpitv.ca": [
+      {
+        "source": "international",
+        "source_id": "HPItv.West.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "HPItvWest.ca"
+      }
+    ],
+    "hpitvinternational.ca": [
+      {
+        "source": "international",
+        "source_id": "HPItv.International.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "HPItvInternational.ca"
+      }
+    ],
+    "hollywoodsuite2000.ca": [
+      {
+        "source": "international",
+        "source_id": "Hollywood.Suite.2000s.ca2"
+      }
+    ],
+    "hollywoodsuite70s.ca": [
+      {
+        "source": "international",
+        "source_id": "Hollywood.Suite.70s+.ca2"
+      }
+    ],
+    "outtv.ca": [
+      {
+        "source": "international",
+        "source_id": "OUTtv.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "OUTtv.ca"
+      }
+    ],
+    "planeteplus.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "PlanetePlus.ca"
+      }
+    ],
+    "ctvsudbury.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVNorthernOntario-CICI.ca"
+      }
+    ],
+    "globalontario.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GlobalPeterborough-CHEX.ca"
+      }
+    ],
+    "RougeTV.ch": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "RogersTVGuelph.ca"
+      }
+    ],
+    "tsn5.ca": [
+      {
+        "source": "international",
+        "source_id": "TSN.5.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TSN5.ca"
+      }
+    ],
+    "canalevasion.ca": [
+      {
+        "source": "international",
+        "source_id": "Canal.Evasion.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CanalEvasion.ca"
+      }
+    ],
+    "documentarychannel.ca": [
+      {
+        "source": "international",
+        "source_id": "documentary.HD.ca2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Documentary+.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DocumentaryCanada.ca"
+      }
+    ],
+    "rewind.ca": [
+      {
+        "source": "international",
+        "source_id": "Rewind.HD.ca2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "RewindTV.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "rewind.ca"
+      }
+    ],
+    "amitv.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "AmiTV.ca"
+      }
+    ],
+    "canald.ca": [
+      {
+        "source": "international",
+        "source_id": "Canal.D.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CanalD.ca"
+      }
+    ],
+    "ctvregina.ca": [
+      {
+        "source": "international",
+        "source_id": "CTV.Regina.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVRegina-CKCK.ca"
+      }
+    ],
+    "globalsaskatoon.ca": [
+      {
+        "source": "international",
+        "source_id": "Global.Saskatoon.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GlobalSaskatoon-CFSK.ca"
+      }
+    ],
+    "ntvcjon.ca": [
+      {
+        "source": "international",
+        "source_id": "NTV.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CJON-NTV.ca"
+      }
+    ],
+    "prise2.ca": [
+      {
+        "source": "international",
+        "source_id": "Prise.2.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Prise2.ca"
+      }
+    ],
+    "globalregina.ca": [
+      {
+        "source": "international",
+        "source_id": "Global.Regina.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GlobalRegina-CFRE.ca"
+      }
+    ],
+    "globalwinnipeg.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GlobalWinnipeg.ca"
+      }
+    ],
+    "ctv2atlanticregion.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTV2Atlantic-ASN.ca"
+      }
+    ],
+    "onesoccer.ca": [
+      {
+        "source": "international",
+        "source_id": "One.Soccer.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "OneSoccer.ca"
+      }
+    ],
+    "zeetv.ca": [
+      {
+        "source": "international",
+        "source_id": "Zee.TV.hk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ZEETV.ca"
+      }
+    ],
+    "citytvtoronto.ca": [
+      {
+        "source": "international",
+        "source_id": "Citytv.Toronto.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CityTv.ca"
+      }
+    ],
+    "WNWHD": [
+      {
+        "source": "international",
+        "source_id": "W.Network.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "WNetwork.ca"
+      }
+    ],
+    "meteomedia.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MeteoMedia.ca"
+      }
+    ],
+    "cinepop.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CinePop.ca"
+      }
+    ],
+    "canalm.ca": [
+      {
+        "source": "international",
+        "source_id": "Canal.M.ca2"
+      }
+    ],
+    "globalbc.ca": [
+      {
+        "source": "international",
+        "source_id": "Global.BC.HD.ca2"
+      }
+    ],
+    "bbcfirst.ca": [
+      {
+        "source": "international",
+        "source_id": "BBC.First.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BBCFirst.ca"
+      }
+    ],
+    "ctvcomedywest.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVComedyChannel.ca"
+      }
+    ],
+    "ctv2windsor.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTV2Windsor-CHWI.ca"
+      }
+    ],
+    "ctv2london.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTV2London-CFPL.ca"
+      }
+    ],
+    "ctvottawa.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVOttawa-CJOH.ca"
+      }
+    ],
+    "ctvmoncton.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVMoncton-CKCW.ca"
+      }
+    ],
+    "sportsnetone.ca": [
+      {
+        "source": "international",
+        "source_id": "Sportsnet.One.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SportsnetOne.ca"
+      }
+    ],
+    "sportsnetontario.ca": [
+      {
+        "source": "international",
+        "source_id": "Sportsnet.Ontario.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SportsnetOntario.ca"
+      }
+    ],
+    "sportsnetwest.ca": [
+      {
+        "source": "international",
+        "source_id": "Sportsnet.West.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SportsnetWest.ca"
+      }
+    ],
+    "sportsnetpacific.ca": [
+      {
+        "source": "international",
+        "source_id": "Sportsnet.(Pacific).ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SportsnetPacific.ca"
+      }
+    ],
+    "sportsneteast.ca": [
+      {
+        "source": "international",
+        "source_id": "Sportsnet.West.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SportsnetEast.ca"
+      }
+    ],
+    "rds.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ReseaudesSports-RDS.ca"
+      }
+    ],
+    "tvasports.ca": [
+      {
+        "source": "international",
+        "source_id": "TVA.Sports.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TVASports.ca"
+      }
+    ],
+    "tvasports2.ca": [
+      {
+        "source": "international",
+        "source_id": "TVA.Sports.2.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TVASports2.ca"
+      }
+    ],
+    "tsn2.ca": [
+      {
+        "source": "international",
+        "source_id": "TSN.2.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TSN2.ca"
+      }
+    ],
+    "tsn3.ca": [
+      {
+        "source": "international",
+        "source_id": "TSN.3.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TSN3.ca"
+      }
+    ],
+    "discoveryvelocity.ca": [
+      {
+        "source": "international",
+        "source_id": "CTV.Speed.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CTVSpeed.ca"
+      }
+    ],
+    "temoin.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TEMOIN.ca"
+      }
+    ],
+    "frissonstv.ca": [
+      {
+        "source": "international",
+        "source_id": "Frissons.TV.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "FrissonsTV.ca"
+      }
+    ],
+    "ellefictions.ca": [
+      {
+        "source": "international",
+        "source_id": "ELLE.FICTIONS.HD.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ELLEFICTIONS.ca"
+      }
+    ],
+    "saltlighttv.ca": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SALTLIGHT.ca"
+      }
+    ],
+    "citytvsaskatchewan.ca": [
+      {
+        "source": "international",
+        "source_id": "City.Saskatchewan.ca2"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CityTvSaskatchewan.ca"
+      }
+    ],
+    "gametv.ca": [
+      {
+        "source": "international",
+        "source_id": "Game.TV.ch"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "GAMEPLUS.ca"
+      }
+    ],
+    "zeecinema.uk": [
+      {
+        "source": "international",
+        "source_id": "Zee.Cinema.UK.in"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ZeeCinema.uk"
+      }
+    ],
+    "4seven.uk": [
+      {
+        "source": "international",
+        "source_id": "4seven.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "4seven.uk"
+      }
+    ],
+    "5star.uk": [
+      {
+        "source": "international",
+        "source_id": "5STAR.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "5STAR.uk"
+      }
+    ],
+    "aajtak.uk": [
+      {
+        "source": "international",
+        "source_id": "AAJ.TAK.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "AAJTak.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "AAJTAK.uk"
+      }
+    ],
+    "92news.uk": [
+      {
+        "source": "international",
+        "source_id": "92.News.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "92News.uk"
+      }
+    ],
+    "b4uplus.uk": [
+      {
+        "source": "international",
+        "source_id": "B4U.Plus.ae"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "B4UPlus.ca"
+      }
+    ],
+    "babytv.uk": [
+      {
+        "source": "international",
+        "source_id": "BabyTV.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BabyTV.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BabyTV.uk"
+      }
+    ],
+    "bbc1.uk": [
+      {
+        "source": "international",
+        "source_id": "BBC1.be"
+      }
+    ],
+    "bbc2.uk": [
+      {
+        "source": "international",
+        "source_id": "BBC2.be"
+      }
+    ],
+    "bbcnews.uk": [
+      {
+        "source": "international",
+        "source_id": "BBC.NEWS.HD.uk"
+      }
+    ],
+    "bbcparliament.uk": [
+      {
+        "source": "international",
+        "source_id": "BBC.Parliament.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BBCParliament.uk"
+      }
+    ],
+    "bbc2northernireland.uk": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BBCTwoNorthernIreland.uk"
+      }
+    ],
+    "bloombergtv.uk": [
+      {
+        "source": "international",
+        "source_id": "Bloomberg.TV.HD.(UK).be"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Bloomberg.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Bloomberg.uk"
+      }
+    ],
+    "cartoonito.uk": [
+      {
+        "source": "international",
+        "source_id": "Cartoonito.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Cartoonito.uk"
+      }
+    ],
+    "channel4.uk": [
+      {
+        "source": "international",
+        "source_id": "Channel.4.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Channel4.uk"
+      }
+    ],
+    "channel5.uk": [
+      {
+        "source": "international",
+        "source_id": "Channel.5.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Channel5.uk"
+      }
+    ],
+    "cnbc.uk": [
+      {
+        "source": "international",
+        "source_id": "CNBC.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CNBC.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CNBC.uk"
+      }
+    ],
+    "cnn.uk": [
+      {
+        "source": "international",
+        "source_id": "CNN.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CNN.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CNN.uk"
+      }
+    ],
+    "colors.uk": [
+      {
+        "source": "international",
+        "source_id": "COLORS.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Colors.uk"
+      }
+    ],
+    "colorsrishtey.uk": [
+      {
+        "source": "international",
+        "source_id": "ColorsRishtey.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ColorsRishtey.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ColorsRishtey.uk"
+      }
+    ],
+    "comedycentralextra.uk": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ComedyCentralExtra.uk"
+      }
+    ],
+    "comedycentral.uk": [
+      {
+        "source": "international",
+        "source_id": "ComedyCentral.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ComedyCentral.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ComedyCentral.uk"
+      }
+    ],
+    "crimeandinvestigationnetwork.uk": [
+      {
+        "source": "international",
+        "source_id": "Crime.and.Investigation.Network.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CrimeandInvestigationNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Crime+Investigation.uk"
+      }
+    ],
+    "discoverychannel.uk": [
+      {
+        "source": "international",
+        "source_id": "Discovery.HD.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DiscoveryChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DiscoveryChannel.uk"
+      }
+    ],
+    "discoveryscience.uk": [
+      {
+        "source": "international",
+        "source_id": "Discovery.Science.br"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ScienceChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DiscoveryScience.uk"
+      }
+    ],
+    "eden.uk": [
+      {
+        "source": "international",
+        "source_id": "Eden.nz"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "eden.nz"
+      }
+    ],
+    "film4.uk": [
+      {
+        "source": "international",
+        "source_id": "Film4.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Film4.uk"
+      }
+    ],
+    "gold.uk": [
+      {
+        "source": "international",
+        "source_id": "U.and.Gold.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Gold.uk"
+      }
+    ],
+    "horseandcountry.uk": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "HorseAndCountry.uk"
+      }
+    ],
+    "itv4.uk": [
+      {
+        "source": "international",
+        "source_id": "ITV4.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ITV4.uk"
+      }
+    ],
+    "mtvclassic.uk": [
+      {
+        "source": "international",
+        "source_id": "MTV.Classic.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MTVClassic.us"
+      }
+    ],
+    "mtv.uk": [
+      {
+        "source": "international",
+        "source_id": "MTV.UK.HD.cz"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MTV.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MTV.uk"
+      }
+    ],
+    "mtvhits.uk": [
+      {
+        "source": "international",
+        "source_id": "MTV.Hits.cz"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MTVHits.nz"
+      }
+    ],
+    "mtvmusic.uk": [
+      {
+        "source": "international",
+        "source_id": "MTV.Music.it"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MTVMusic.uk"
+      }
+    ],
+    "natgeo.uk": [
+      {
+        "source": "international",
+        "source_id": "Nat.Geo.HD.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NationalGeographicPacific.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NationalGeographic.ca"
+      }
+    ],
+    "nickjunior.uk": [
+      {
+        "source": "international",
+        "source_id": "Nick.Junior.es"
+      }
+    ],
+    "nickjrtoo.uk": [
+      {
+        "source": "international",
+        "source_id": "Nick.Jr..Too.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NickJrToo.uk"
+      }
+    ],
+    "nicktoons.uk": [
+      {
+        "source": "international",
+        "source_id": "Nicktoons.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Nicktoons.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Nicktoons.uk"
+      }
+    ],
+    "pop.uk": [
+      {
+        "source": "international",
+        "source_id": "POP.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "POPPacific.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Pop.uk"
+      }
+    ],
+    "questred.uk": [
+      {
+        "source": "international",
+        "source_id": "Quest.Red.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "QuestRed.uk"
+      }
+    ],
+    "skysportsracing.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Sports.Racing.HD.ie"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkySportsRacing.uk"
+      }
+    ],
+    "RTEOne.ie": [
+      {
+        "source": "international",
+        "source_id": "RTE.One.HD.ie"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "RTEOne.ie"
+      }
+    ],
+    "sky1.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky1.HD.UK.cz"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyOne.uk"
+      }
+    ],
+    "skynews.uk": [
+      {
+        "source": "international",
+        "source_id": "SkyNewsUK.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyNews.uk"
+      }
+    ],
+    "starbharat.uk": [
+      {
+        "source": "international",
+        "source_id": "Star.Bharat.hk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StarBharat.us"
+      }
+    ],
+    "stargold.uk": [
+      {
+        "source": "international",
+        "source_id": "Star.Gold.hk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StarGold.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "StarGold.nz"
+      }
+    ],
+    "stv.uk": [
+      {
+        "source": "international",
+        "source_id": "STV.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "STV.uk"
+      }
+    ],
+    "tlc.uk": [
+      {
+        "source": "international",
+        "source_id": "TLC.HD.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TLC.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TLC.uk"
+      }
+    ],
+    "292cc86d86843e997d42cda43a917f29": [
+      {
+        "source": "international",
+        "source_id": "Zing.USA.in"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Zing.ca"
+      }
+    ],
+    "clublandtv.uk": [
+      {
+        "source": "international",
+        "source_id": "Clubland.TV.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ClublandTV.uk"
+      }
+    ],
+    "skypremiere.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Premiere.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyCinemaPremiere.uk"
+      }
+    ],
+    "skythriller.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Thriller.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyCinemaThriller.uk"
+      }
+    ],
+    "skygreats.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Greats.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyCinemaGreats.uk"
+      }
+    ],
+    "skycinemacomedy.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Cinema.Comedy.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyCinemaComedy.uk"
+      }
+    ],
+    "e4.uk": [
+      {
+        "source": "international",
+        "source_id": "E4.HD.UK.cz"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "E4.uk"
+      }
+    ],
+    "popmax.uk": [
+      {
+        "source": "international",
+        "source_id": "POP.Max.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "PopMax.uk"
+      }
+    ],
+    "fiveusa.uk": [
+      {
+        "source": "international",
+        "source_id": "5.USA.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "5USA.uk"
+      }
+    ],
+    "amc.uk": [
+      {
+        "source": "international",
+        "source_id": "AMC+.amcchannels.es"
+      },
+      {
+        "source": "usa2",
+        "source_id": "AMC.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "AMC.ca"
+      }
+    ],
+    "now80s.uk": [
+      {
+        "source": "international",
+        "source_id": "NOW.80s.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NOW80s.uk"
+      }
+    ],
+    "pbsamerica.uk": [
+      {
+        "source": "international",
+        "source_id": "PBS.America.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "PBSAmerica.uk"
+      }
+    ],
+    "thebox.uk": [
+      {
+        "source": "international",
+        "source_id": "The.Box.uk"
+      }
+    ],
+    "itv2.uk": [
+      {
+        "source": "international",
+        "source_id": "ITV2.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ITV2.uk"
+      }
+    ],
+    "more4.uk": [
+      {
+        "source": "international",
+        "source_id": "More4.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "More4.uk"
+      }
+    ],
+    "blaze.uk": [
+      {
+        "source": "international",
+        "source_id": "BLAZE.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "BlazeTV.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Blaze.uk"
+      }
+    ],
+    "skyatlantic.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Atlantic.HD.UK.cz"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyAtlantic.uk"
+      }
+    ],
+    "mtvbase.uk": [
+      {
+        "source": "international",
+        "source_id": "MTV.Base.de"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MTVbase.za"
+      }
+    ],
+    "nickelodeon.uk": [
+      {
+        "source": "international",
+        "source_id": "NICKELODEON.be"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Nickelodeon.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Nickelodeon.uk"
+      }
+    ],
+    "cbbc.uk": [
+      {
+        "source": "international",
+        "source_id": "CBBC.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CBBC.uk"
+      }
+    ],
+    "skyhits.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Cinema.Hits.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyCinemaHits.uk"
+      }
+    ],
+    "bbc1northernireland.uk": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BBCOneNorthernIreland.uk"
+      }
+    ],
+    "natgeowild.uk": [
+      {
+        "source": "international",
+        "source_id": "NatGeoWild.HD.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "NationalGeographicWild.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NationalGeographicWild.ca"
+      }
+    ],
+    "foodnetwork.uk": [
+      {
+        "source": "international",
+        "source_id": "Food.Network.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "FoodNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "FoodNetwork.uk"
+      }
+    ],
+    "sonytv.uk": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SONYTV.uk"
+      }
+    ],
+    "5select.uk": [
+      {
+        "source": "international",
+        "source_id": "5SELECT.uk"
+      }
+    ],
+    "animalplanet.uk": [
+      {
+        "source": "international",
+        "source_id": "AnimalPlanet.UK.cz"
+      },
+      {
+        "source": "usa2",
+        "source_id": "AnimalPlanet.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "AnimalPlanet.uk"
+      }
+    ],
+    "racinguk.uk": [
+      {
+        "source": "international",
+        "source_id": "Racing.UK.ie"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "RacingTV.uk"
+      }
+    ],
+    "skyarts.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Arts.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyArts.uk"
+      }
+    ],
+    "really.uk": [
+      {
+        "source": "international",
+        "source_id": "Really.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Really.uk"
+      }
+    ],
+    "sonysab.uk": [
+      {
+        "source": "international",
+        "source_id": "SONY.SAB.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SONYSAB.uk"
+      }
+    ],
+    "france24.uk": [
+      {
+        "source": "international",
+        "source_id": "FRANCE.24.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "France24.uk"
+      }
+    ],
+    "mutv.uk": [
+      {
+        "source": "international",
+        "source_id": "MUTV.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MUTV.uk"
+      }
+    ],
+    "mtvlive.uk": [
+      {
+        "source": "international",
+        "source_id": "MTV.LIVE.at"
+      },
+      {
+        "source": "usa2",
+        "source_id": "MTVLive.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "MTVLive.uk"
+      }
+    ],
+    "b4umusic.uk": [
+      {
+        "source": "international",
+        "source_id": "B4U.Music.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "B4UMusic.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "B4UMusic.uk"
+      }
+    ],
+    "itv1anglia.uk": [
+      {
+        "source": "international",
+        "source_id": "ITV1.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ITV1Anglia.uk"
+      }
+    ],
+    "bbc1wales.uk": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BBCOneWales.uk"
+      }
+    ],
+    "skysportsf1.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Sports.F1.HD.ie"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkySportsF1.uk"
+      }
+    ],
+    "kicctv.uk": [
+      {
+        "source": "international",
+        "source_id": "KICC.TV.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "KICCTV.uk"
+      }
+    ],
+    "trtworld.uk": [
+      {
+        "source": "international",
+        "source_id": "TRT.World.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TRTWorld.uk"
+      }
+    ],
+    "euronews.uk": [
+      {
+        "source": "international",
+        "source_id": "Euronews.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Euronews.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Euronews.uk"
+      }
+    ],
+    "bbcscotland.uk": [
+      {
+        "source": "international",
+        "source_id": "BBC.Scotland.be"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BBCScotland.uk"
+      }
+    ],
+    "citv.uk": [
+      {
+        "source": "international",
+        "source_id": "CITV.uk"
+      }
+    ],
+    "skysportsgolf.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Sports.Golf.HD.ie"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkySportsGolf.uk"
+      }
+    ],
+    "tinypop.uk": [
+      {
+        "source": "international",
+        "source_id": "UK:.Tiny.Pop.be"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TinyPop.uk"
+      }
+    ],
+    "starplus.uk": [
+      {
+        "source": "international",
+        "source_id": "Star.Plus.TV.al"
+      },
+      {
+        "source": "usa2",
+        "source_id": "StarPlus.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "StarPlus.za"
+      }
+    ],
+    "islamchannel.uk": [
+      {
+        "source": "international",
+        "source_id": "Islam.Channel.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "IslamChannel.uk"
+      }
+    ],
+    "emanchannel.uk": [
+      {
+        "source": "international",
+        "source_id": "Eman.Channel.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "EmanChannel.uk"
+      }
+    ],
+    "cartoonnetwork.uk": [
+      {
+        "source": "international",
+        "source_id": "CARTOON.NETWORK.at"
+      },
+      {
+        "source": "usa2",
+        "source_id": "CartoonNetwork.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CartoonNetwork.uk"
+      }
+    ],
+    "skysportscricket.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Sports.Cricket.HD.ie"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkySportsCricket.uk"
+      }
+    ],
+    "skysportspremiereleague.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Sports.Premier.League.HD.ie"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkySportsPremierLeague.uk"
+      }
+    ],
+    "bbc2wales.uk": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BBCTwoWales.uk"
+      }
+    ],
+    "britishmuslim.uk": [
+      {
+        "source": "international",
+        "source_id": "British.Muslim.uk"
+      }
+    ],
+    "londonlive.uk": [
+      {
+        "source": "international",
+        "source_id": "London.Live.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "LondonLive.uk"
+      }
+    ],
+    "btsport1.uk": [
+      {
+        "source": "international",
+        "source_id": "TNT.Sports.1.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TNTSports1.uk"
+      }
+    ],
+    "btsport2.uk": [
+      {
+        "source": "international",
+        "source_id": "TNT.Sports.2.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TNTSports2.uk"
+      }
+    ],
+    "btsport3.uk": [
+      {
+        "source": "international",
+        "source_id": "TNT.Sports.3.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TNTSports3.uk"
+      }
+    ],
+    "skysportsaction.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Sports.Action.HD.ie"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkySportsAction.uk"
+      }
+    ],
+    "skysportsplus.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Sports.Plus.HD.ie"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkySportsPlus.uk"
+      }
+    ],
+    "skysportsfootball.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Sports.Football.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkySportsFootball.uk"
+      }
+    ],
+    "skysportsmainevent.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Sports.Main.Event.HD.ie"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkySportsMainEvent.uk"
+      }
+    ],
+    "skysportsnews.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Sports.News.cz"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkySportsNews.uk"
+      }
+    ],
+    "skysportsmix.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Sports.Mix.HD.ie"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkySportsMix.uk"
+      }
+    ],
+    "skydrama.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Drama.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyCinemaDrama.uk"
+      }
+    ],
+    "bbc4.uk": [
+      {
+        "source": "international",
+        "source_id": "BBC.Four.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BBCFour.uk"
+      }
+    ],
+    "wion.uk": [
+      {
+        "source": "international",
+        "source_id": "WION.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "WION.uk"
+      }
+    ],
+    "greatmovies.uk": [
+      {
+        "source": "international",
+        "source_id": "GREAT!.movies.uk"
+      }
+    ],
+    "RTENews.uk": [
+      {
+        "source": "international",
+        "source_id": "RTE.News.Now.ie"
+      }
+    ],
+    "skyscifihorror.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.SciFi.&.Horror.SD.cz"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyCinemaSci-fiAndHorror.uk"
+      }
+    ],
+    "discoverydmax.uk": [
+      {
+        "source": "international",
+        "source_id": "DMAX.UK.ch"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DMAX.uk"
+      }
+    ],
+    "discoveryturbo.uk": [
+      {
+        "source": "international",
+        "source_id": "DiscoveryTurbo.au"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DiscoveryTurbo.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DiscoveryTurbo.uk"
+      }
+    ],
+    "skycrime.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Crime.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyCrime.uk"
+      }
+    ],
+    "boomerang.uk": [
+      {
+        "source": "international",
+        "source_id": "Boomerang.HD.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Boomerang.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Boomerang.uk"
+      }
+    ],
+    "skyhistory.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.History.HD.ie"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyHistory.uk"
+      }
+    ],
+    "bbc1scotland.uk": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BBCOneScotland.uk"
+      }
+    ],
+    "s4c.uk": [
+      {
+        "source": "international",
+        "source_id": "S4C.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "S4C.uk"
+      }
+    ],
+    "historychannel.uk": [
+      {
+        "source": "international",
+        "source_id": "History.Channel.br"
+      },
+      {
+        "source": "usa2",
+        "source_id": "HistoryChannelPacific.us"
+      }
+    ],
+    "discoveryhistory.uk": [
+      {
+        "source": "international",
+        "source_id": "Discovery.History.SD.cz"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DiscoveryHistory.uk"
+      }
+    ],
+    "tntsports4.uk": [
+      {
+        "source": "international",
+        "source_id": "TNT.Sports.4.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TNTSports4.uk"
+      }
+    ],
+    "itv3.uk": [
+      {
+        "source": "international",
+        "source_id": "ITV3.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ITV3.uk"
+      }
+    ],
+    "RTETwo.ie": [
+      {
+        "source": "international",
+        "source_id": "RTE.Two.HD.ie"
+      }
+    ],
+    "skyanimation.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Animation.HD.ie"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyCinemaAnimation.uk"
+      }
+    ],
+    "skywitness.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Witness.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyWitness.uk"
+      }
+    ],
+    "quest.uk": [
+      {
+        "source": "international",
+        "source_id": "QUEST.uk"
+      },
+      {
+        "source": "usa2",
+        "source_id": "Quest.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Quest.uk"
+      }
+    ],
+    "skyselect.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Cinema.Select.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyCinemaSelect.uk"
+      }
+    ],
+    "challenge.uk": [
+      {
+        "source": "international",
+        "source_id": "Challenge.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Challenge.uk"
+      }
+    ],
+    "utv.uk": [
+      {
+        "source": "international",
+        "source_id": "UTV.uk"
+      }
+    ],
+    "lfctv.uk": [
+      {
+        "source": "international",
+        "source_id": "LFCTV.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "LFCTV.uk"
+      }
+    ],
+    "talktv.uk": [
+      {
+        "source": "international",
+        "source_id": "UK:.Talk.be"
+      }
+    ],
+    "skynature.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Nature.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyNature.uk"
+      }
+    ],
+    "premiersports1.uk": [
+      {
+        "source": "international",
+        "source_id": "Premier.Sports.1.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "PremierSports1.uk"
+      }
+    ],
+    "e4extra.uk": [
+      {
+        "source": "international",
+        "source_id": "E4.Extra.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "E4Extra.uk"
+      }
+    ],
+    "bbcsouth.uk": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "BBCOneSouth.uk"
+      }
+    ],
+    "talkingpictures.uk": [
+      {
+        "source": "international",
+        "source_id": "TalkingPictures.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TalkingPicturesTV.uk"
+      }
+    ],
+    "truecrime.uk": [
+      {
+        "source": "international",
+        "source_id": "UK:.True.Crime.UK.be"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TrueCrime.uk"
+      }
+    ],
+    "skyaction.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Action.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyCinemaAction.uk"
+      }
+    ],
+    "cbeebies.uk": [
+      {
+        "source": "international",
+        "source_id": "CBeebies.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "CBeebies.uk"
+      }
+    ],
+    "tntsports5.uk": [
+      {
+        "source": "international",
+        "source_id": "TNT.Sports.5.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TNTSports5.uk"
+      }
+    ],
+    "premiersports2.uk": [
+      {
+        "source": "international",
+        "source_id": "Premier.Sports.2.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "PremierSports2.uk"
+      }
+    ],
+    "5action.uk": [
+      {
+        "source": "international",
+        "source_id": "5ACTION.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "5Action.uk"
+      }
+    ],
+    "skydocumentaries.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Documentaries.HD.uk"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkyDocumentaries.uk"
+      }
+    ],
+    "skysportstennis.uk": [
+      {
+        "source": "international",
+        "source_id": "Sky.Sports.Tennis.HD.ie"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SkySportsTennis.uk"
+      }
+    ],
+    "6ter.fr": [
+      {
+        "source": "international",
+        "source_id": "6ter.fr"
+      }
+    ],
+    "arte.fr": [
+      {
+        "source": "international",
+        "source_id": "Arte.fr"
+      }
+    ],
+    "cstar.fr": [
+      {
+        "source": "international",
+        "source_id": "CSTAR.fr"
+      }
+    ],
+    "france2.fr": [
+      {
+        "source": "international",
+        "source_id": "France.2..fr"
+      }
+    ],
+    "france3.fr": [
+      {
+        "source": "international",
+        "source_id": "France.3.fr"
+      }
+    ],
+    "france5.fr": [
+      {
+        "source": "international",
+        "source_id": "France.5..fr"
+      }
+    ],
+    "franceinfo.fr": [
+      {
+        "source": "international",
+        "source_id": "Franceinfo.fr"
+      }
+    ],
+    "france24.fr": [
+      {
+        "source": "international",
+        "source_id": "France.24.FR.cy"
+      }
+    ],
+    "m6.fr": [
+      {
+        "source": "international",
+        "source_id": "M6.fr"
+      }
+    ],
+    "tf1.fr": [
+      {
+        "source": "international",
+        "source_id": "TF1.fr"
+      }
+    ],
+    "tv5monde.fr": [
+      {
+        "source": "international",
+        "source_id": "TV5.Monde.fr"
+      }
+    ],
+    "w9.fr": [
+      {
+        "source": "international",
+        "source_id": "W9.fr"
+      }
+    ],
+    "m6music.fr": [
+      {
+        "source": "international",
+        "source_id": "M6.Music.fr"
+      }
+    ],
+    "mezzo.fr": [
+      {
+        "source": "international",
+        "source_id": "Mezzo.fr"
+      }
+    ],
+    "equidia.fr": [
+      {
+        "source": "international",
+        "source_id": "Equidia.fr"
+      }
+    ],
+    "infosport.fr": [
+      {
+        "source": "international",
+        "source_id": "Infosport+.fr"
+      }
+    ],
+    "action.fr": [
+      {
+        "source": "international",
+        "source_id": "Action.fr"
+      }
+    ],
+    "canal.fr": [
+      {
+        "source": "international",
+        "source_id": "CANAL+.fr"
+      }
+    ],
+    "canalseries.fr": [
+      {
+        "source": "international",
+        "source_id": "CANAL+SERIES.fr"
+      }
+    ],
+    "canalsport.fr": [
+      {
+        "source": "international",
+        "source_id": "Canal+.Sport.fr"
+      }
+    ],
+    "rtl9.fr": [
+      {
+        "source": "international",
+        "source_id": "RTL9.fr"
+      }
+    ],
+    "serieclub.fr": [
+      {
+        "source": "international",
+        "source_id": "SERIE.CLUB.fr"
+      }
+    ],
+    "Syfy.fr": [
+      {
+        "source": "international",
+        "source_id": "Syfy.fr"
+      }
+    ],
+    "tfx.fr": [
+      {
+        "source": "international",
+        "source_id": "TFX.fr"
+      }
+    ],
+    "tmc.fr": [
+      {
+        "source": "international",
+        "source_id": "TMC.fr"
+      }
+    ],
+    "animaux.fr": [
+      {
+        "source": "international",
+        "source_id": "Animaux.fr"
+      }
+    ],
+    "CrimeDistrict.fr": [
+      {
+        "source": "international",
+        "source_id": "Crime.District.fr"
+      }
+    ],
+    "discoverychannel.fr": [
+      {
+        "source": "international",
+        "source_id": "Discovery.Channel.fr"
+      }
+    ],
+    "DiscoveryInvestigation.fr": [
+      {
+        "source": "international",
+        "source_id": "Discovery.Investigation.fr"
+      }
+    ],
+    "rmcstory.fr": [
+      {
+        "source": "international",
+        "source_id": "RMC.STORY.fr"
+      }
+    ],
+    "seasons.fr": [
+      {
+        "source": "international",
+        "source_id": "Seasons.fr"
+      }
+    ],
+    "trek.fr": [
+      {
+        "source": "international",
+        "source_id": "Trek.fr"
+      }
+    ],
+    "ushuaia TV.fr": [
+      {
+        "source": "international",
+        "source_id": "Ushuaia.TV.fr"
+      }
+    ],
+    "ab1.fr": [
+      {
+        "source": "international",
+        "source_id": "AB1.fr"
+      }
+    ],
+    "bet.fr": [
+      {
+        "source": "international",
+        "source_id": "BET.fr"
+      }
+    ],
+    "eentertainment.fr": [
+      {
+        "source": "international",
+        "source_id": "E!.Entertainment.fr"
+      }
+    ],
+    "traceurban.fr": [
+      {
+        "source": "international",
+        "source_id": "Trace.Urban.fr"
+      }
+    ],
+    "TVM3.ch": [
+      {
+        "source": "international",
+        "source_id": "TVM3.ch"
+      }
+    ],
+    "boomerang.fr": [
+      {
+        "source": "international",
+        "source_id": "Boomerang.fr"
+      }
+    ],
+    "canalj.fr": [
+      {
+        "source": "international",
+        "source_id": "Canal.J.fr"
+      }
+    ],
+    "gameone.fr": [
+      {
+        "source": "international",
+        "source_id": "Game.One.fr"
+      }
+    ],
+    "gulli.fr": [
+      {
+        "source": "international",
+        "source_id": "Gulli.fr"
+      }
+    ],
+    "jone.fr": [
+      {
+        "source": "international",
+        "source_id": "J-One.fr"
+      }
+    ],
+    "mangas.fr": [
+      {
+        "source": "international",
+        "source_id": "Mangas.fr"
+      }
+    ],
+    "nickelodeon.fr": [
+      {
+        "source": "international",
+        "source_id": "Nickelodeon.fr"
+      }
+    ],
+    "piwi.fr": [
+      {
+        "source": "international",
+        "source_id": "Piwi+.fr"
+      }
+    ],
+    "teletoon.fr": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "TeletoonFrancais.ca"
+      }
+    ],
+    "tiji.fr": [
+      {
+        "source": "international",
+        "source_id": "TIJI.fr"
+      }
+    ],
+    "DisneyChannel.us": [
+      {
+        "source": "international",
+        "source_id": "Disney.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "DisneyChannel.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "DisneyChannel.ca"
+      }
+    ],
+    "NRJHits.fr": [
+      {
+        "source": "international",
+        "source_id": "NRJ.Hits.fr"
+      }
+    ],
+    "france4.fr": [
+      {
+        "source": "international",
+        "source_id": "France.4..fr"
+      }
+    ],
+    "cnews.fr": [
+      {
+        "source": "international",
+        "source_id": "CNews.fr"
+      }
+    ],
+    "euronews.fr": [
+      {
+        "source": "international",
+        "source_id": "Euronews.fr"
+      }
+    ],
+    "lci.fr": [
+      {
+        "source": "international",
+        "source_id": "LCI.fr"
+      }
+    ],
+    "RedBullTV.us": [
+      {
+        "source": "usa2",
+        "source_id": "RedbullTV.us"
+      }
+    ],
+    "7Mate.au": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "7mateDarwin.au"
+      }
+    ],
+    "9Life.au": [
+      {
+        "source": "international",
+        "source_id": "9LifeBrisbane.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "9LifeDarwin.au"
+      }
+    ],
+    "9Rush.au": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "9RushAdelaide.au"
+      }
+    ],
+    "ABC Kids": [
+      {
+        "source": "international",
+        "source_id": "ABCKidsPerth.au"
+      }
+    ],
+    "ABCNews24.au": [
+      {
+        "source": "international",
+        "source_id": "ABCNewsHobart.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ABCNewsHobart.au"
+      }
+    ],
+    "Channel9.au": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Channel9Adelaide.au"
+      }
+    ],
+    "Channels.ng": [
+      {
+        "source": "international",
+        "source_id": "Channels.ng"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "Channel9Sydney.au"
+      }
+    ],
+    "ESPN2.au": [
+      {
+        "source": "international",
+        "source_id": "ESPN2.au"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ESPN2.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ESPN2.au"
+      }
+    ],
+    "OlympicChannel.us": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "OlympicChannel.ca"
+      }
+    ],
+    "OutdoorChannel.us": [
+      {
+        "source": "international",
+        "source_id": "Outdoor.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "OutdoorChannel.us"
+      }
+    ],
+    "RacingUK.uk": [
+      {
+        "source": "international",
+        "source_id": "Racingcom.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "RACINGCOM.au"
+      }
+    ],
+    "RacingCom.au": [
+      {
+        "source": "international",
+        "source_id": "Racingcom.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "RACINGCOM.au"
+      }
+    ],
+    "racing.com.au": [
+      {
+        "source": "international",
+        "source_id": "Racingcom.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "RACINGCOM.au"
+      }
+    ],
+    "SBSCNBC.kr": [
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SBSCanberra.au"
+      }
+    ],
+    "SBSFood.au": [
+      {
+        "source": "international",
+        "source_id": "SBSFoodBrisbane.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SBSFoodBrisbane.au"
+      }
+    ],
+    "SBSViceland.au": [
+      {
+        "source": "international",
+        "source_id": "SBSVicelandMelbourne.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SBSVicelandMelbourne.au"
+      }
+    ],
+    "SBSWorldMovies.au": [
+      {
+        "source": "international",
+        "source_id": "SBSWorldMoviesPerth.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "SBSWorldMoviesPerth.au"
+      }
+    ],
+    "TennisChannel.us": [
+      {
+        "source": "international",
+        "source_id": "Tennis.Channel.HD.us2"
+      },
+      {
+        "source": "usa2",
+        "source_id": "TennisChannel.us"
+      }
+    ],
+    "Ten.es": [
+      {
+        "source": "international",
+        "source_id": "TEN.es"
+      }
+    ],
+    "abcnews.au": [
+      {
+        "source": "international",
+        "source_id": "ABC.News.ch"
+      }
+    ],
+    "ABCME.au": [
+      {
+        "source": "international",
+        "source_id": "ABCMelbourne.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ABCMelbourne.au"
+      }
+    ],
+    "beINSports1.au": [
+      {
+        "source": "international",
+        "source_id": "beINSports1.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "beINSPORTS1.au"
+      }
+    ],
+    "beINSports2.au": [
+      {
+        "source": "international",
+        "source_id": "beINSports2.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "beINSPORTS2.au"
+      }
+    ],
+    "beINSports3.au": [
+      {
+        "source": "international",
+        "source_id": "beINSports3.au"
+      },
+      {
+        "source": "usa2",
+        "source_id": "beINSPORTS3.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "beINSPORTS3.au"
+      }
+    ],
+    "ESPN.au": [
+      {
+        "source": "international",
+        "source_id": "ESPN.au"
+      },
+      {
+        "source": "usa2",
+        "source_id": "ESPN.us"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "ESPN.au"
+      }
+    ],
+    "FoxSports3.au": [
+      {
+        "source": "international",
+        "source_id": "FoxSports503.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NSW-SydneyFOXSPORTS503.au"
+      }
+    ],
+    "FoxSports5.au": [
+      {
+        "source": "international",
+        "source_id": "FoxSports505.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NSW-SydneyFOXSPORTS505.au"
+      }
+    ],
+    "FoxSports6.au": [
+      {
+        "source": "international",
+        "source_id": "FoxSports506.au"
+      },
+      {
+        "source": "iptv_epg_custom1",
+        "source_id": "NSW-SydneyFOXSPORTS506.au"
+      }
+    ]
+  }
+}
