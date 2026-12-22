@@ -3,7 +3,10 @@
     "international": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz",
     "usa2": "http://iptv-epg.org/files/epg-us.xml",
     "iptv_epg_custom1": "https://iptv-epg.org/files/epg-nsvgrxlqnl.xml",
-    "iptv_epg_custom2": "https://iptv-epg.org/files/epg-gegrisehsb.xml"
+    "iptv_epg_custom2": "https://iptv-epg.org/files/epg-gegrisehsb.xml",
+    "epg_esp_portuguese_romance": "https://iptv-epg.org/files/epg-xhvanjtest.xml",
+    "epg_slavic_baltic_balkan": "https://iptv-epg.org/files/epg-xqkqgmcgwz.xml",
+    "epg_med_caucas_asia": "https://iptv-epg.org/files/epg-ilqajiabbg.xml.gz"
   },
   "channels": {
     "amc.us": [
