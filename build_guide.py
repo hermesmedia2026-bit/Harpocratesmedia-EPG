@@ -4,8 +4,8 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from collections import defaultdict
 
-MAP_FILE = "id_map.json"
-OUT_FILE = "custom_guide.xml.gz"
+MAP_FILE = "id_map_2.json"
+OUT_FILE = "custom_guide_2.xml.gz"
 
 def fetch_source(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
