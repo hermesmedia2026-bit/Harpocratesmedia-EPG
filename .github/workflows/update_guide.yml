@@ -18,9 +18,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: python build_guide.py
+      - run: python build_guide_2.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@github.com"
-          git add custom_guide.xml.gz
+          git add custom_guide.xml.gz custom_guide_2.xml.gz
           git diff --cached --quiet || git commit -m "Refresh custom_guide.xml.gz"
           git push
